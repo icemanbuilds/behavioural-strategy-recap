@@ -116,3 +116,4 @@ th{font-family:var(--head);font-weight:600;background:var(--paper)}
 .end a:hover{transform:translateY(-3px)}
 .score{font-size:15px;color:var(--soft);margin-top:10px}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.flow{stroke-dashoffset:0}.node{opacity:1}.spec i{transform:none}html{scroll-behavior:auto}}
+.pg{display:inline-block;font-size:12.5px;padding:1px 7px;border-radius:6px;background:var(--paper);border:1px solid var(--rule);color:var(--soft);font-family:var(--body);margin-left:6px;vertical-align:2px;white-space:nowrap}
