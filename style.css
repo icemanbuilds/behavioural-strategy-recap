@@ -1,9 +1,9 @@
 :root{color-scheme:light dark;
---paper:light-dark(#f4efe6,#14120f);--sheet:light-dark(#fffdf8,#1d1a16);--ink:light-dark(#1f1b16,#ece6dc);--soft:light-dark(#5f574c,#b3aa9c);--rule:light-dark(#e2d9c9,#38322a);
---process:light-dark(#145da8,#7fb2ec);--processw:light-dark(#e3eefa,#16273a);
---risk:light-dark(#ad3043,#f08a99);--riskw:light-dark(#f9e5e8,#3a1a20);
---evidence:light-dark(#7044b5,#b99af0);--evidencew:light-dark(#efe8fa,#291f3b);
---india:light-dark(#8a5707,#e4b25e);--indiaw:light-dark(#f8eedc,#33260f);
+--paper:light-dark(#eff4f8,#13202d);--sheet:light-dark(#fff,#1c2c3c);--ink:light-dark(#182a3c,#e8f0f8);--soft:light-dark(#506579,#afc0d1);--rule:light-dark(#cbd7e1,#42566b);
+--process:light-dark(#145da8,#87c3ff);--processw:light-dark(#e7f1fc,#203e5d);
+--risk:light-dark(#ad3043,#ff9bad);--riskw:light-dark(#fcebf0,#4c2838);
+--evidence:light-dark(#7044b5,#c6a8ff);--evidencew:light-dark(#f0eafa,#392e55);
+--india:light-dark(#8a5707,#f3c06f);--indiaw:light-dark(#fff1d9,#493b25);
 --good:light-dark(#2d6a3e,#8fd3a2);--goodw:light-dark(#e4f2e7,#17301e);
 --head:"Sentient","Hedvig Letters Serif",Georgia,serif;--body:"Hedvig Letters Serif",Georgia,serif}
 *{box-sizing:border-box;min-width:0}
