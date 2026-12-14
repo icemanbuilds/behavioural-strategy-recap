@@ -3,29 +3,157 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Behavioural Strategy recap: Sessions 1 to 8</title>
+<title>Behavioural Strategy, pre-midterm</title>
+<meta name="claude:search" content="A plain-language revision page for the first half of an MBA course in Behavioural Strategy, built from the student's end-term notes. Each concept is explained as what it is, why it happens and how to use it in an exam answer: biases, group traps, the behavioural theory of the firm, overconfidence and attribution, prospect theory, social comparison and time orientation, with short notes on what each case shows. Calm serif study style.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&display=swap" rel="stylesheet">
 <link href="https://api.fontshare.com/v2/css?f[]=sentient@400,500,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<style>
+:root{color-scheme:light dark;
+--paper:light-dark(#f4efe6,#14120f);--sheet:light-dark(#fffdf8,#1d1a16);--ink:light-dark(#1f1b16,#ece6dc);--soft:light-dark(#5f574c,#b3aa9c);--rule:light-dark(#e2d9c9,#38322a);
+--process:light-dark(#145da8,#7fb2ec);--processw:light-dark(#e3eefa,#16273a);
+--risk:light-dark(#ad3043,#f08a99);--riskw:light-dark(#f9e5e8,#3a1a20);
+--evidence:light-dark(#7044b5,#b99af0);--evidencew:light-dark(#efe8fa,#291f3b);
+--india:light-dark(#8a5707,#e4b25e);--indiaw:light-dark(#f8eedc,#33260f);
+--good:light-dark(#2d6a3e,#8fd3a2);--goodw:light-dark(#e4f2e7,#17301e);
+--head:"Sentient","Hedvig Letters Serif",Georgia,serif;--body:"Hedvig Letters Serif",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 var(--body);overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.12;margin:0 0 .5em;font-weight:600}
+h1{font-size:clamp(34px,6vw,54px);letter-spacing:-.01em}
+h2{font-size:clamp(26px,4vw,36px)}
+h3{font-size:21px;margin-top:1.4em}
+p{margin:0 0 1em}
+a{color:var(--process)}
+strong{font-weight:600}
+code{overflow-wrap:anywhere}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;gap:14px;height:52px}
+.bar b{font-family:var(--head);font-weight:600;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar span{margin-left:auto;color:var(--soft);font-size:14px;white-space:nowrap}
+.prog{position:absolute;left:0;bottom:-1px;height:3px;background:var(--process);width:0;transition:width .15s}
+.toc{border-bottom:1px solid var(--rule);background:var(--sheet)}
+.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:thin}
+.toc a{flex:none;text-decoration:none;color:var(--soft);font-size:14px;padding:6px 11px;border-radius:999px;border:1px solid var(--rule);background:var(--paper)}
+.toc a:hover,.toc a:focus-visible{color:var(--ink);border-color:var(--soft)}
+.toc a.done{color:var(--good);border-color:var(--good)}
+@media(min-width:900px){.toc{position:sticky;top:52px;z-index:19}}
+/* hero */
+.hero{padding:44px 0 28px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center}
+.lede{font-size:19px;color:var(--soft);max-width:34em}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{font-size:13.5px;padding:4px 10px;border-radius:999px;background:var(--sheet);border:1px solid var(--rule);color:var(--soft)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.map{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;padding:10px}
+.map svg{width:100%;height:auto;display:block}
+.map text{font-family:var(--body);fill:var(--ink)}
+.map .small{font-size:12.5px;fill:var(--soft)}
+.flow{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 2.4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.node{opacity:0;animation:pop .6s ease forwards}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pulse{animation:pulse 2.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+/* band */
+.band{background:var(--sheet);border-block:1px solid var(--rule);padding:28px 0}
+.line{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.step{border:1px solid var(--rule);border-radius:12px;padding:10px 12px;background:var(--paper);text-decoration:none;color:var(--ink);transition:transform .2s,border-color .2s}
+.step:hover{transform:translateY(-2px);border-color:var(--soft)}
+.step small{display:block;color:var(--soft);font-size:13px}
+.step b{font-family:var(--head);font-weight:600;font-size:16px;display:block;line-height:1.2;margin:2px 0}
+.step i{font-style:normal;font-size:13.5px;color:var(--soft)}
+/* sections */
+.sec{padding:52px 0 30px;border-bottom:1px solid var(--rule)}
+.num{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--paper);font-family:var(--head);font-size:17px;margin-bottom:12px}
+.sessions{color:var(--soft);font-size:15px;margin:-4px 0 14px}
+.summary{font-size:19px;max-width:42em;border-left:4px solid var(--process);padding:4px 0 4px 16px;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:16px 0}
+.card{background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:16px 18px}
+.card h4{font-size:18px;margin-bottom:6px}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.card ul{margin:0 0 1em;padding-left:1.1em}
+.card li{margin-bottom:4px}
+.t-process{border-top:4px solid var(--process)}.t-risk{border-top:4px solid var(--risk)}.t-evidence{border-top:4px solid var(--evidence)}.t-india{border-top:4px solid var(--india)}.t-good{border-top:4px solid var(--good)}
+.tag{display:inline-block;font-size:12.5px;padding:2px 8px;border-radius:999px;margin:0 4px 6px 0;font-family:var(--body)}
+.tg-p{background:var(--processw);color:var(--process)}.tg-r{background:var(--riskw);color:var(--risk)}.tg-e{background:var(--evidencew);color:var(--evidence)}.tg-i{background:var(--indiaw);color:var(--india)}.tg-g{background:var(--goodw);color:var(--good)}
+.gen{display:inline-block;font-size:12.5px;padding:2px 8px;border-radius:6px;border:1px dashed var(--soft);color:var(--soft);margin-left:6px;vertical-align:2px}
+.case{background:var(--indiaw);border:1px solid color-mix(in srgb,var(--india) 35%,transparent);border-radius:14px;padding:18px 20px;margin:18px 0}
+.case h4{color:var(--india);font-size:19px}
+.trap{background:var(--riskw);border-left:4px solid var(--risk);border-radius:0 12px 12px 0;padding:12px 16px;margin:16px 0}
+.trap b{color:var(--risk)}
+.visual{background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:14px;margin:18px 0}
+.visual svg{width:100%;height:auto;display:block}
+.visual svg text{font-family:var(--body);fill:var(--ink);font-size:14px}
+.visual svg .s{font-size:12.5px;fill:var(--soft)}
+.visual figcaption{color:var(--soft);font-size:14.5px;margin-top:8px}
+details{border:1px solid var(--rule);border-radius:12px;background:var(--sheet);margin:12px 0}
+details>summary{cursor:pointer;padding:13px 16px;font-family:var(--head);font-weight:600;font-size:17px;list-style:none;display:flex;gap:10px;align-items:center}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"+";display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--soft);font-family:var(--body);font-size:16px;transition:transform .25s}
+details[open]>summary::before{transform:rotate(45deg)}
+details .in{padding:0 18px 14px}
+details[open] .in{animation:pop .35s ease}
+.recall{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin-top:14px}
+.recall details{margin:0;background:var(--paper)}
+.recall summary{font-family:var(--body);font-weight:400;font-size:16px}
+.recall .in{color:var(--ink);border-top:1px dashed var(--rule);padding-top:10px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:22px}
+button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--soft);background:transparent;color:var(--ink);cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--process);outline-offset:2px}
+button.on{background:var(--good);border-color:var(--good);color:var(--sheet)}
+.next{font-size:15px;text-decoration:none}
+/* chain */
+.chain{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;margin:14px 0}
+.chain div{flex:1 1 130px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:9px 11px;font-size:14.5px;position:relative}
+.chain div b{display:block;font-family:var(--head);font-weight:600;font-size:13px;color:var(--soft)}
+/* bars */
+.spec{display:grid;gap:6px;margin:12px 0}
+.spec div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px;align-items:center;font-size:14.5px}
+.spec i{display:block;height:14px;border-radius:7px;font-style:normal;transform-origin:left;transform:scaleX(0);transition:transform 1s ease}
+.seen .spec i{transform:scaleX(1)}
+/* table */
+table{border-collapse:collapse;width:100%;font-size:15.5px;background:var(--sheet);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:var(--head);font-weight:600;background:var(--paper)}
+.scroll{overflow-x:auto}
+@media(max-width:640px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:8.4em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.6em;margin-inline-start:-7.9em;color:var(--soft);font-size:13px;white-space:normal}.stack td:empty{display:none}}
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.rv.seen{opacity:1;transform:none}
+footer{padding:40px 0 70px;color:var(--soft);font-size:15px}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.flow{stroke-dashoffset:0}.node{opacity:1}.spec i{transform:none}html{scroll-behavior:auto}}
+.pg{display:inline-block;font-size:12.5px;padding:1px 7px;border-radius:6px;background:var(--paper);border:1px solid var(--rule);color:var(--soft);font-family:var(--body);margin-left:6px;vertical-align:2px;white-space:nowrap}
+.cx{border:1px solid var(--rule);border-radius:14px;background:var(--sheet);padding:16px 20px;margin:16px 0}
+.cx h3{margin:0 0 10px;font-size:21px}
+.cx p{margin:8px 0;max-width:44em}
+.lab{display:block;font-family:var(--head);font-weight:600;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--soft);margin-bottom:2px}
+.cx.t-risk{border-left:4px solid var(--risk)}.cx.t-process{border-left:4px solid var(--process)}.cx.t-evidence{border-left:4px solid var(--evidence)}.cx.t-good{border-left:4px solid var(--good)}.cx.t-india{border-left:4px solid var(--india)}
+.shows{background:var(--indiaw);border:1px solid color-mix(in srgb,var(--india) 35%,transparent);border-radius:14px;padding:14px 18px;margin:16px 0}
+.shows .lab{color:var(--india)}
+.links{background:var(--processw);border-radius:14px;padding:14px 18px;margin:18px 0}
+.links .lab{color:var(--process)}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
-<body data-store="bs-recap-pre-done">
-
-<header class="bar"><div class="wrap"><b>Behavioural Strategy recap</b><nav class="sw" aria-label="Pages"><a href="pre-midterm.html" aria-current="page">Sessions 1 to 8</a><a href="post-midterm.html">Sessions 9 to 13</a></nav><span id="pct">0% read</span></div><div class="prog" id="prog"></div></header>
+<body><header class="bar"><div class="wrap"><b>Behavioural Strategy, pre-midterm</b><span id="pct">0% read</span></div><div class="prog" id="prog"></div></header>
 
 <nav class="toc" aria-label="Sections"><div class="wrap">
-<a href="#s1">1 Mind</a><a href="#s2">2 The field</a><a href="#s3">3 Theory of the firm</a><a href="#s4">4 Atos</a><a href="#s5">5 Overconfidence</a><a href="#s6">6 Four Indian cases</a><a href="#s7">7 Theranos</a><a href="#s8">8 Prospect theory</a><a href="#s9">9 Comparison</a><a href="#s10">10 Facebook</a><a href="#s11">11 Time</a><a href="#s12">12 Admont</a><a href="#s13">13 Router</a><a href="#s14">14 Exam kit</a><a href="#quiz">Quiz</a><a href="post-midterm.html">Sessions 9 to 13</a>
+<a href="#s1">1 Biases</a><a href="#s2">2 The field</a><a href="#s3">3 Theory of the firm</a><a href="#s4">4 Atos</a><a href="#s5">5 Overconfidence</a><a href="#s6">6 Indian cases</a><a href="#s7">7 Theranos</a><a href="#s8">8 Prospect theory</a><a href="#s9">9 Comparison</a><a href="#s10">10 Facebook</a><a href="#s11">11 Time</a><a href="#s12">12 Admont, Das</a><a href="#s13">13 Which idea</a><a href="#s14">14 Exam kit</a><a href="#quiz">Quiz</a>
 </div></nav>
 
 <section class="hero" id="fits"><div class="wrap">
 <div>
-<h1>Strategy is decided by people, and people are predictable.</h1>
-<p class="lede">Biases bend the forecast, a reference point decides what feels like a loss, peers set the bar, the firm's coalition bargains over what to do, and the time horizon decides whether managers fix today or build for later.</p>
-<p>Sessions 1 to 8, from the end-term notes. Every section carries its <span class="pg">p. 12</span> page number in those notes, so in an open-book exam you can jump straight to the source. Skim once in about 15 minutes; open the <b>+</b> panels where you are unsure. The <a href="post-midterm.html">post-midterm page</a> has Sessions 9 to 13.</p>
-<div class="meta"><span class="pill">Sessions 1 to 8</span><span class="pill">Notes pp. 1 to 19, 28 to 32, 47 to 53</span><span class="pill">Atos, Theranos, Facebook, Admont</span></div>
+<h1>Strategy is made by people, and people make predictable mistakes.</h1>
+<p class="lede">The whole course rests on one idea. Classic strategy assumes managers are fully rational and pick the best option. Behavioural strategy says they are not: they take mental shortcuts, they judge results against a target rather than in absolute terms, they argue inside groups, and they look at different time horizons. If you understand those mistakes, you can explain why firms decide what they decide, and you can suggest fixes.</p>
+<p>This page covers Sessions 1 to 8. Each idea is explained in three parts: what it is, why it happens, and how to use it in an exam answer. The grey tags such as <span class="pg">p. 12</span> are page numbers in your end-term notes. The <a href="https://claude.ai/artifact/LDJsv9w9tr6oqgEvwXHfbR">post-midterm page</a> covers Sessions 9 to 13.</p>
 </div>
-<figure class="map" aria-label="Concept map of the first half">
+<figure class="map" aria-label="How the first half fits together">
 <svg viewBox="0 0 560 400" role="img">
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
 <g style="color:var(--soft)" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -35,503 +163,382 @@
 <path class="flow" style="animation-delay:.6s" d="M360 150 C 330 190 300 210 260 238" marker-end="url(#ah)"/>
 <path class="flow" style="animation-delay:.9s" d="M200 290 C 220 320 250 330 270 335" marker-end="url(#ah)"/>
 <path class="flow" style="animation-delay:.9s" d="M430 290 C 410 320 380 330 360 335" marker-end="url(#ah)"/>
-<path class="flow" style="animation-delay:1.2s" d="M150 270 C 100 240 90 210 95 200" marker-end="url(#ah)" stroke-dasharray="4 5"/>
 </g>
-<g class="node" style="animation-delay:.1s"><rect x="14" y="40" width="136" height="60" rx="12" fill="var(--riskw)" stroke="var(--risk)"/><text x="82" y="66" text-anchor="middle">Biases</text><text x="82" y="86" text-anchor="middle" class="small">overconfidence, blame</text></g>
+<g class="node" style="animation-delay:.1s"><rect x="14" y="40" width="136" height="60" rx="12" fill="var(--riskw)" stroke="var(--risk)"/><text x="82" y="66" text-anchor="middle">Mental shortcuts</text><text x="82" y="86" text-anchor="middle" class="small">biases</text></g>
 <g class="node" style="animation-delay:.25s"><rect x="14" y="145" width="136" height="60" rx="12" fill="var(--evidencew)" stroke="var(--evidence)"/><text x="82" y="171" text-anchor="middle">Comparisons</text><text x="82" y="191" text-anchor="middle" class="small">targets, rivals</text></g>
-<g class="node" style="animation-delay:.45s"><rect x="282" y="95" width="180" height="60" rx="12" fill="var(--processw)" stroke="var(--process)"/><text x="372" y="121" text-anchor="middle">Reference point</text><text x="372" y="141" text-anchor="middle" class="small">gain or loss?</text></g>
-<g class="node" style="animation-delay:.7s"><rect x="100" y="238" width="170" height="56" rx="12" fill="var(--riskw)" stroke="var(--risk)"/><text x="185" y="262" text-anchor="middle">Below it</text><text x="185" y="281" text-anchor="middle" class="small">search, gamble</text></g>
-<g class="node" style="animation-delay:.8s"><rect x="340" y="238" width="190" height="56" rx="12" fill="var(--goodw)" stroke="var(--good)"/><text x="435" y="262" text-anchor="middle">Above it, with slack</text><text x="435" y="281" text-anchor="middle" class="small">protect gains, explore</text></g>
-<g class="node" style="animation-delay:1.05s"><rect x="150" y="322" width="260" height="62" rx="12" fill="var(--indiaw)" stroke="var(--india)"/><text x="280" y="348" text-anchor="middle">Strategic choice</text><text x="280" y="368" text-anchor="middle" class="small">bargained by a coalition, timed by horizon</text></g>
-<text x="40" y="232" class="small pulse">outcome feeds back</text>
+<g class="node" style="animation-delay:.45s"><rect x="282" y="95" width="180" height="60" rx="12" fill="var(--processw)" stroke="var(--process)"/><text x="372" y="121" text-anchor="middle">Reference point</text><text x="372" y="141" text-anchor="middle" class="small">is this a gain or a loss?</text></g>
+<g class="node" style="animation-delay:.7s"><rect x="100" y="238" width="170" height="56" rx="12" fill="var(--riskw)" stroke="var(--risk)"/><text x="185" y="262" text-anchor="middle">Below target</text><text x="185" y="281" text-anchor="middle" class="small">search, take risk</text></g>
+<g class="node" style="animation-delay:.8s"><rect x="340" y="238" width="190" height="56" rx="12" fill="var(--goodw)" stroke="var(--good)"/><text x="435" y="262" text-anchor="middle">Above target</text><text x="435" y="281" text-anchor="middle" class="small">protect gains</text></g>
+<g class="node" style="animation-delay:1.05s"><rect x="150" y="322" width="260" height="62" rx="12" fill="var(--indiaw)" stroke="var(--india)"/><text x="280" y="348" text-anchor="middle">The firm's decision</text><text x="280" y="368" text-anchor="middle" class="small">negotiated by groups, shaped by time</text></g>
 </svg>
 </figure>
 </div></section>
 
-<section class="band"><div class="wrap">
-<h2 style="font-size:24px">Pre-midterm at a glance</h2>
-<div class="line">
-<a class="step" href="#s1"><small>Session 1</small><b>The lens</b><i>Biases, groups, three schools</i></a>
-<a class="step" href="#s3"><small>Session 2</small><b>Theory of the firm</b><i>Case: Atos</i></a>
-<a class="step" href="#s5"><small>Sessions 3, 4</small><b>Overconfidence, attribution</b><i>Cases: Theranos, four Indian firms</i></a>
-<a class="step" href="#s8"><small>Sessions 5 to 7</small><b>Prospect theory, reference, comparison</b><i>Case: Facebook fake news</i></a>
-<a class="step" href="#s11"><small>Session 8</small><b>Time</b><i>Case: Admont, Das reading</i></a>
-<a class="step" href="post-midterm.html"><small>Sessions 9 to 13</small><b>Post-midterm page</b><i>Aspirations, search, attention</i></a>
-</div>
-</div></section>
-
 <main class="wrap">
 
+<!-- 1 -->
 <section class="sec rv" id="s1">
 <div class="num">1</div>
-<h2>The mind takes shortcuts, and groups amplify them</h2>
+<h2>How minds and groups get decisions wrong</h2>
 <p class="sessions">Session 1 <span class="pg">pp. 1 to 2</span></p>
-<p class="summary">A heuristic is a shortcut that saves effort. A bias is a systematic error that shortcut produces. A good answer names the shortcut or distorted input and shows how it changed the choice.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Trap</th><th>Mechanism and course example</th><th>Fix</th></tr></thead><tbody>
-<tr><td><b>Anchoring</b></td><td>First number sets the start, people adjust too little. Tata Nano's low price anchored its perceived value; Nokia anchored on feature phones.</td><td>Set your own estimate before seeing the quote; test other positionings.</td></tr>
-<tr><td><b>Availability</b></td><td>Vivid, easily recalled cases feel common. Flipkart flash sales, post-demonetisation cash fears, airline incidents.</td><td>Compare the vivid case with rates over time.</td></tr>
-<tr><td><b>Recency</b></td><td>The newest news gets too much weight, as when an investor extrapolates the latest regulatory story.</td><td>Use multi-period trends; write down how much new evidence should move the forecast.</td></tr>
-<tr><td><b>Confirmation</b></td><td>Seek or read evidence to fit a prior belief. Nokia's smartphone response, Kingfisher ignoring adverse feedback.</td><td>Ask what result would disprove the plan; name a contrary reviewer.</td></tr>
-<tr><td><b>Overconfidence</b></td><td>Exaggerated ability, position or certainty. Jio and Tesla's aggressive entry as discussion examples; a big bet alone does not prove it.</td><td>Comparable launches, forecast ranges, downside limits.</td></tr>
-</tbody></table></div>
-<div class="grid">
-<div class="card t-risk"><h4>Group traps</h4><ul><li><b>Groupthink:</b> pressure for consensus kills dissent (subprime lending before 2008). Fix: independent views before the meeting, a formal dissenter.</li><li><b>Group polarization:</b> discussion pushes the group further the way it already leaned. Fix: collect forecasts before discussion.</li><li><b>Social loafing:</b> effort drops when contributions cannot be identified (Coal India, Enron as illustrations). Fix: identifiable work and deadlines.</li></ul></div>
-<div class="card t-process"><h4>Decision theory and emotion</h4><ul><li><b>Bounded rationality</b> (Simon): limited information, time, processing. Airtel's targeted plans and Google ranking cut the customer's search.</li><li><b>Emotional intelligence</b> (Goleman, 1995): Mahindra training, Southwest hiring; United Airlines 2017 shows a mishandled incident fuelling anger.</li></ul></div>
-<div class="card t-good"><h4>Mindset and nudges</h4><ul><li><b>Growth mindset</b> (Dweck, 2006): Wipro, Microsoft under Nadella (CEO from 2014).</li><li><b>Nudge</b> (Thaler and Sunstein, 2008): change the choice architecture, keep the choice. Indian Railways "No Bill, No Payment"; UK organ donation wording projected about 96,000 extra registrations a year.</li></ul></div>
-</div>
-<details><summary>Customer-level examples from the notes</summary><div class="in">
-<p>HUL's Kan Khajura Tesan reached rural audiences with free mobile entertainment, lowering the effort to engage. Coca-Cola's cultural adaptation, Amul's "Utterly Butterly Delicious", Apple's interface: familiarity, emotion and ease drive adoption. HDFC Bank loyalty and Amazon's shopping flow use behavioural data to reduce friction. Tata's code of conduct is a shared behavioural standard.</p>
-<p><b>Case question (p. 1):</b> a manager acts on one viral complaint from yesterday and ignores a year of retention data. That is availability, plus recency because of the timing, plus confirmation if they only look for agreeing evidence. Compare complaint rates first.</p>
-<p><b>Exam distinction (p. 2):</b> pressure to agree is groupthink or conformity; hiding behind a shared output is loafing; a changed default that leaves the alternative open is a nudge.</p>
+<p class="summary">The brain cannot weigh every fact, so it uses shortcuts. A <b>heuristic</b> is one of those shortcuts: a quick rule of thumb that usually saves time. A <b>bias</b> is the mistake that a shortcut produces again and again in the same direction. The key word is "systematic": a bias is not a random slip, it pushes judgement the same wrong way every time, which is why it can be predicted and corrected.</p>
+
+<div class="cx t-risk"><h3>Anchoring</h3>
+<p><span class="lab">What it is</span>The first number you see becomes a starting point, and you adjust away from it too little, even when that first number is arbitrary.</p>
+<p><span class="lab">Why it happens</span>Adjusting takes effort, so the mind stops adjusting as soon as the answer feels reasonable, which leaves it close to the anchor.</p>
+<p><span class="lab">In the exam</span>Point to the first figure the decision-makers saw (an opening price, last year's budget, an early forecast) and show the final decision stayed close to it. The fix is to form your own estimate before you look at anyone else's number.</p></div>
+
+<div class="cx t-risk"><h3>Availability</h3>
+<p><span class="lab">What it is</span>People judge how common or likely something is by how easily they can recall an example of it.</p>
+<p><span class="lab">Why it happens</span>Vivid, recent or emotional events are easy to remember, so they feel more frequent than they really are.</p>
+<p><span class="lab">In the exam</span>Use it when a manager reacts to one striking incident and ignores the data. The fix is to compare the incident with the actual rate over time.</p></div>
+
+<div class="cx t-risk"><h3>Recency</h3>
+<p><span class="lab">What it is</span>Giving the latest information too much weight and older information too little.</p>
+<p><span class="lab">Why it happens</span>The newest news is the most present in the mind, so people treat it as the start of a trend.</p>
+<p><span class="lab">In the exam</span>Use it when a decision is driven by what happened last week rather than a longer record. The fix is to look at several periods and decide in advance how much new evidence should change the forecast.</p></div>
+
+<div class="cx t-risk"><h3>Confirmation bias</h3>
+<p><span class="lab">What it is</span>Looking for, noticing and believing evidence that supports what you already think, and ignoring evidence against it.</p>
+<p><span class="lab">Why it happens</span>Being wrong is uncomfortable, and agreeing evidence feels more trustworthy.</p>
+<p><span class="lab">In the exam</span>Use it when leaders dismiss warnings that clash with their plan. The fix is to ask "what result would prove this plan wrong?" and to appoint someone whose job is to argue the other side.</p></div>
+
+<div class="cx t-process"><h3>Groupthink, group polarisation and social loafing</h3>
+<p><span class="lab">What they are</span><b>Groupthink:</b> a group wants agreement so much that people stop raising doubts. <b>Group polarisation:</b> discussion pushes a group further in the direction it already leaned, so a cautious group becomes more cautious and a bold group bolder. <b>Social loafing:</b> people put in less effort when their own contribution cannot be seen.</p>
+<p><span class="lab">Why they happen</span>People want to belong and avoid conflict; in discussion they hear more arguments for the side they already favour; and in a group, no single person feels responsible.</p>
+<p><span class="lab">In the exam</span>Separate them carefully. Pressure to agree is groupthink. Hiding behind shared work is loafing. Fixes: collect independent views before the meeting, name a formal dissenter, and make each person's work identifiable.</p></div>
+
+<div class="cx t-good"><h3>Bounded rationality and nudges</h3>
+<p><span class="lab">What they are</span><b>Bounded rationality</b> (Herbert Simon) means people are rational only within limits of information, time and brainpower, so they simplify. A <b>nudge</b> (Thaler and Sunstein, 2008) changes how a choice is presented, such as the default option or the wording, without removing any option.</p>
+<p><span class="lab">Why they matter</span>If people cannot process everything, the way a choice is set up strongly shapes what they pick. Designing that set-up is called choice architecture.</p>
+<p><span class="lab">In the exam</span>A nudge changes the default or the framing while every option stays open. If an option is banned or forced, it is not a nudge.</p></div>
+
+<details><summary>Three more ideas named in Session 1</summary><div class="in">
+<p><b>Prospect theory</b> (Kahneman and Tversky, 1979) is explained in Section 8. <b>Emotional intelligence</b> (Goleman, 1995) is the ability to recognise and manage your own emotions and other people's; it matters because leaders' handling of emotion shapes how a decision is received. <b>Growth mindset</b> (Dweck, 2006) is the belief that ability can be developed through effort, which makes people more willing to learn from failure.</p>
 </div></details>
 <div class="recall">
-<details><summary>Heuristic versus bias?</summary><div class="in">A heuristic is the shortcut; a bias is the systematic error it can produce.</div></details>
-<details><summary>A committee that started cautious ends up extremely cautious after discussion.</summary><div class="in">Group polarization.</div></details>
-<details><summary>What makes a nudge a nudge?</summary><div class="in">It changes defaults, wording or timing while the other options stay available.</div></details>
+<details><summary>Heuristic or bias: which is the shortcut?</summary><div class="in">The heuristic is the shortcut. The bias is the repeated error it produces.</div></details>
+<details><summary>A cautious committee becomes even more cautious after discussion.</summary><div class="in">Group polarisation.</div></details>
 </div>
 <div class="row"><button data-done="s1">Mark done</button><a class="next" href="#s2">Next: the field</a></div>
 </section>
 
+<!-- 2 -->
 <section class="sec rv" id="s2">
 <div class="num">2</div>
-<h2>Behavioural strategy: three schools, four problems</h2>
+<h2>What behavioural strategy is, and its three schools</h2>
 <p class="sessions">Session 1 <span class="pg">pp. 3 to 4</span></p>
-<p class="summary">Powell, Lovallo and Fox (2011): behavioural strategy brings cognitive and social psychology into strategic management, so theory and practice reflect how people actually think, feel and interact. Resources matter, but their effect depends on how people notice, interpret and coordinate.</p>
-<div class="grid">
-<div class="card t-risk"><span class="tag tg-r">Reductionist</span><h4>The individual mind</h4><p>Which heuristic or bias shaped the decision? Inspired by Kahneman and Tversky. Methods: forecast records, experiments, independent estimates. Example: Amazon-style quantitative models as an outside benchmark.</p></div>
-<div class="card t-process"><span class="tag tg-p">Pluralist</span><h4>Groups and coalitions</h4><p>Competing interests, bargaining, conflict resolution. Influenced by March and Simon. Example: IBM's Agile transformation. Method: watch the process, the incentives, whose voice reaches the decision.</p></div>
-<div class="card t-evidence"><span class="tag tg-e">Contextualist</span><h4>Shared meaning</h4><p>How people make sense of ambiguous events and build meanings. Influenced by Weick. Example: Airbnb reviews shaping trust between hosts and guests. Method: interviews, narratives.</p></div>
-</div>
-<p><b>All three on one case (Nike launch):</b> the reductionist checks whether forecast ranges are too narrow, the pluralist asks how marketing, design and finance settle priorities, the contextualist asks how brand stories decide what feels worth doing. <b>Methodological pluralism</b> (Bendersky and McGinn) mixes qualitative and quantitative evidence.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Research problem</th><th>Idea</th><th>Course examples</th></tr></thead><tbody>
-<tr><td>1. Scale from individual to collective</td><td>Aggregation need not match the average person (Schelling); groupthink (Janis), polarization (Isenberg).</td><td>Goldman Sachs team incentives, Apple shared vision, Bridgewater radical transparency.</td></tr>
-<tr><td>2. Psychological foundations of strategy theory</td><td>Economics underexplains why firms read incentives differently; institutional theory (Meyer and Rowan).</td><td>Wells Fargo cross-selling metrics; Unilever and Starbucks adapting in China.</td></tr>
-<tr><td>3. Complex executive judgement</td><td>Sensemaking under pressure (Cyert and March, Simon, Weick); dynamic capabilities (Teece, Pisano, Shuen).</td><td>Toyota crisis, BP Deepwater Horizon, J&amp;J Tylenol, Intel's AI shift.</td></tr>
-<tr><td>4. Design psychological architecture</td><td>Defaults, routines, meeting design, incentives; Senge's learning organisation.</td><td>Pixar Braintrust, Google offices, 3M psychological safety.</td></tr>
-</tbody></table></div>
-<details><summary>Why firms need it, plus the extras: RBV, motivation, Agile, neurostrategy</summary><div class="in">
-<p><b>Status quo bias</b> and <b>loss aversion</b> help explain Kodak's slow move to digital, alongside business model and capability limits. <b>Resource-based view</b> (Barney, 1991): Netflix's analytics as a hard-to-copy resource. <b>Intrinsic motivation</b> (Deci and Ryan, 1985): Google's 20% Time; judge it by protected time and ideas taken forward, because nominal time means little to overloaded staff.</p>
-<p><b>Agile</b> (Rigby, Sutherland, Takeuchi): short cycles and feedback; Spotify. <b>Neurostrategy</b> (Powell), <b>cross-disciplinary research</b> (Henrich et al.), <b>data-driven decisions</b> (LaValle et al., Alibaba).</p>
-<p><b>Case question (p. 3):</b> a firm dismisses a rival because it assumes customers never switch. Individual level: overconfidence. Group level: which teams can challenge leadership. Context level: how the company's own story about its customers made the assumption feel true.</p>
-<p><b>Likely question (p. 4):</b> why can excellent individuals make poor collective decisions? Aggregation: early agreement from leaders, selective information and loyalty rewards make the group share one error. Redesign information flow and incentives.</p>
-</div></details>
+<p class="summary">Behavioural strategy (Powell, Lovallo and Fox, 2011) brings psychology into strategic management. Traditional strategy explains success through resources and markets. Behavioural strategy adds that resources only matter through people: how they notice things, interpret them, feel about them and coordinate with each other. So two firms with the same resources can decide very differently.</p>
+
+<div class="cx t-risk"><h3>The reductionist school</h3>
+<p><span class="lab">What it is</span>Explains decisions through the individual mind: which bias or shortcut shaped this person's judgement. It grows out of Kahneman and Tversky's work.</p>
+<p><span class="lab">How it studies decisions</span>Experiments, forecast records and comparing independent estimates.</p>
+<p><span class="lab">In the exam</span>Use it when one leader's judgement drove the outcome.</p></div>
+
+<div class="cx t-process"><h3>The pluralist school</h3>
+<p><span class="lab">What it is</span>Explains decisions through groups: the firm is a set of people and departments with different interests who bargain until they reach a decision. It grows out of March and Simon.</p>
+<p><span class="lab">How it studies decisions</span>Watching the process: who is in the room, what each group is rewarded for, whose voice reaches the decision.</p>
+<p><span class="lab">In the exam</span>Use it when the outcome came from a compromise between departments.</p></div>
+
+<div class="cx t-evidence"><h3>The contextualist school</h3>
+<p><span class="lab">What it is</span>Explains decisions through shared meaning: how people in a firm make sense of an unclear situation and build a common story about it. It grows out of Karl Weick's idea of sensemaking.</p>
+<p><span class="lab">How it studies decisions</span>Interviews and narratives.</p>
+<p><span class="lab">In the exam</span>Use it when the firm's own beliefs about itself or its customers made a choice feel obviously right.</p></div>
+
+<div class="links"><span class="lab">How they connect</span><p>They are three levels of the same problem: the individual, the group and the shared story. The strongest answers use all three, which the notes call methodological pluralism, meaning you combine different kinds of evidence.</p></div>
+
+<div class="cx t-good"><h3>The four research problems</h3>
+<p><b>1. Scaling up.</b> A group's decision is not simply the average of its members' views. Good individuals can make a bad collective decision because they hear the same information, defer to early opinions and are rewarded for loyalty.</p>
+<p><b>2. Psychological foundations of strategy theory.</b> Economic theory alone cannot explain why firms read the same incentives differently; psychology fills that gap.</p>
+<p><b>3. Complex executive judgement.</b> How leaders make sense of messy, fast-changing situations under pressure, and how firms reconfigure their resources (dynamic capabilities).</p>
+<p><b>4. Designing the psychological architecture.</b> Firms can design defaults, routines, meetings and incentives so people decide better.</p></div>
+<p><b>Likely question (p. 4):</b> why can excellent individuals make poor collective decisions? Answer with problem 1: shared information, early agreement and loyalty rewards make everyone share one error, so the fix is to redesign how information flows and what people are rewarded for.</p>
 <div class="row"><button data-done="s2">Mark done</button><a class="next" href="#s3">Next: theory of the firm</a></div>
 </section>
 
+<!-- 3 -->
 <section class="sec rv" id="s3">
 <div class="num">3</div>
-<h2>The firm is a coalition that satisfices and searches when hurt</h2>
+<h2>The behavioural theory of the firm</h2>
 <p class="sessions">Session 2 <span class="pg">pp. 5 to 6</span></p>
-<p class="summary">Behavioural Theory of the Firm (Carnegie School: Simon 1947, March and Simon 1958, Cyert and March 1963). A firm is a coalition of managers, owners, employees and functions that bargains over goals, searches selectively and adopts an acceptable option, not the profit-maximising one.</p>
-<div class="grid">
-<div class="card t-process"><h4>Five building blocks</h4><ul><li><b>Bounded rationality:</b> simplified models of the world.</li><li><b>Aspiration level:</b> the acceptable threshold, updated by past results and peers.</li><li><b>Satisficing:</b> take the first option that clears the threshold.</li><li><b>Organisational slack:</b> resources beyond current needs (cash, capacity, time).</li><li><b>Coalitional behaviour:</b> sales wants price cuts, finance protects margin, the CEO brokers a capped promotion.</li></ul></div>
-<div class="card t-evidence"><h4>Four relational concepts</h4><ul><li><b>Quasi-resolution of conflict:</b> local subgoals, minimum outcomes, sequential attention to goals.</li><li><b>Uncertainty avoidance:</b> short feedback loops, contracts, rolling plans.</li><li><b>Problemistic search:</b> a shortfall triggers search near the problem (Flipkart moving to higher-margin electronics).</li><li><b>Organisational learning:</b> outcomes rewrite routines and aspirations.</li></ul></div>
-<div class="card t-good"><h4>Slack search</h4><p>Spare resources fund exploration with no crisis, building a <b>solution stock</b> of ideas and capabilities for later. Atos's EcoAct is the course example. Both searches can run at once.</p></div>
-</div>
-<div class="chain">
-<div><b>1 Compare</b>Performance against aspiration</div>
-<div><b>2 Shortfall</b>Gap identified</div>
-<div><b>3 Search</b>Locally, near the problem</div>
-<div><b>4 Adopt</b>A satisfactory response</div>
-<div><b>5 Measure</b>Results</div>
-<div><b>6 Update</b>Routines or the aspiration</div>
-</div>
-<div class="trap"><b>Two failure modes.</b> <b>Competence trap:</b> a routine that worked keeps running after the world changed. <b>Organisational myopia:</b> fixating on nearby fixes and current measures, like raising discounts every quarter to hide a weakening product.</div>
-<details><summary>Critiques and the three extensions</summary><div class="in">
-<p><b>Critiques (p. 6):</b> underplays competition and environment; explains acceptable performance better than aggressive optimisation; weak on radical moves and escaping competence traps.</p>
-<p><b>Extensions:</b> cognitive representations (managers' mental maps of a market), dynamic capabilities (reconfiguring resources), exploration versus exploitation (pilot budgets make the trade-off visible).</p>
-<p><b>Exam distinction (p. 5):</b> profit maximisation picks the highest-profit option from the feasible set; BTF describes a constrained process of negotiated goals, selective search and an acceptable choice. Satisficing still needs reasoned thresholds.</p>
-<p><b>Startup exercise:</b> investors want growth, operations sees a cash gap. Agree a survival floor (runway, service reliability), set a growth aspiration, stage expansion against milestones.</p>
-<p><b>Exam question:</b> why do routines help and hurt? They save thinking and store learning, but a routine reinforced by success can outlive its conditions. Pair outcome feedback with scanning and experiments.</p>
+<p class="summary">The behavioural theory of the firm (BTF) comes from the Carnegie School: Simon (1947), March and Simon (1958), Cyert and March (1963). Economics assumes a firm is one rational actor that maximises profit. BTF says a firm is a <b>coalition</b>: a group of managers, owners, employees and departments with different goals. They bargain, they search only when they have to, and they accept the first option that is good enough.</p>
+
+<div class="cx t-process"><h3>Aspiration level and satisficing</h3>
+<p><span class="lab">What it is</span>An <b>aspiration level</b> is the result the firm considers acceptable, set by its own past results and by what similar firms achieve. <b>Satisficing</b> (satisfy plus suffice) means choosing the first option that clears that bar, instead of searching for the best possible option.</p>
+<p><span class="lab">Why it happens</span>Because of bounded rationality: searching costs time and attention, so firms stop when the result is good enough.</p>
+<p><span class="lab">In the exam</span>Contrast it with profit maximisation, which would compare every option and pick the highest profit. BTF describes how firms actually decide.</p></div>
+
+<div class="cx t-process"><h3>Quasi-resolution of conflict</h3>
+<p><span class="lab">What it is</span>The coalition never fully settles its disagreements. Instead it splits a big goal into local goals for each department, sets minimum acceptable levels, and attends to goals one after another rather than all at once.</p>
+<p><span class="lab">Why it matters</span>It explains why firms pursue goals that seem to contradict each other and why strategies are often compromises.</p></div>
+
+<div class="cx t-process"><h3>Uncertainty avoidance</h3>
+<p><span class="lab">What it is</span>Firms prefer to reduce uncertainty rather than predict it, using short feedback loops, contracts and plans that are revised often.</p></div>
+
+<div class="cx t-risk"><h3>Problemistic search</h3>
+<p><span class="lab">What it is</span>When results fall below the aspiration level, the firm starts searching for a solution. The search begins close to the problem and to familiar solutions, and widens only if nothing nearby works.</p>
+<p><span class="lab">Why it happens</span>A shortfall is a signal that something must change, and the nearest fixes are the cheapest to find.</p>
+<p><span class="lab">In the exam</span>The trigger is a performance gap. Name the gap, then show the search stayed local.</p></div>
+
+<div class="cx t-good"><h3>Organisational slack and slack search</h3>
+<p><span class="lab">What it is</span><b>Slack</b> is spare resources beyond what current work needs: extra cash, capacity or time. <b>Slack search</b> uses those spare resources to explore new ideas even when there is no crisis. Over time this builds a <b>solution stock</b>, a store of ideas and capabilities the firm can draw on later.</p>
+<p><span class="lab">In the exam</span>Problemistic search is triggered by a problem; slack search is made possible by spare resources. A firm can do both at once.</p></div>
+
+<div class="cx t-evidence"><h3>Organisational learning, and its two traps</h3>
+<p><span class="lab">What it is</span>Results feed back into the firm's routines and aspiration levels: success reinforces a routine, failure changes it.</p>
+<p><span class="lab">The traps</span><b>Competence trap:</b> a routine that worked keeps being used after the world has changed, because past success makes it feel safe. <b>Organisational myopia:</b> focusing on nearby, short-term fixes and current measures, and missing the bigger picture.</p>
+<p><span class="lab">In the exam</span>"Routines help and hurt": they save effort and store learning, but they can outlive the conditions that made them work.</p></div>
+
+<div class="links"><span class="lab">The loop to draw in an answer</span><p>Compare results with the aspiration, notice a gap, search near the problem, adopt a good-enough answer, measure the result, then update the routine or the aspiration.</p></div>
+<details><summary>Critiques and extensions <span class="pg">p. 6</span></summary><div class="in">
+<p><b>Critiques:</b> BTF underplays competition and the wider environment, explains "acceptable" performance better than ambitious moves, and says little about radical change. <b>Extensions:</b> managers' mental maps of the market (cognitive representations), the ability to rebuild resources (dynamic capabilities), and the balance between exploring new things and exploiting current ones.</p>
 </div></details>
-<div class="recall">
-<details><summary>Name the four relational concepts.</summary><div class="in">Quasi-resolution of conflict, uncertainty avoidance, problemistic search, organisational learning.</div></details>
-<details><summary>What is a solution stock?</summary><div class="in">A repertoire of ideas and capabilities built by slack search, ready for future decisions.</div></details>
-<details><summary>Three extensions of BTF?</summary><div class="in">Cognitive representations, dynamic capabilities, exploration versus exploitation.</div></details>
-</div>
 <div class="row"><button data-done="s3">Mark done</button><a class="next" href="#s4">Next: Atos</a></div>
 </section>
 
+<!-- 4 -->
 <section class="sec rv" id="s4">
 <div class="num">4</div>
-<h2>Atos: a crisis fix and a future bet at the same time</h2>
+<h2>Atos: the BTF case</h2>
 <p class="sessions">Session 2 case <span class="pg">pp. 7 to 9, 47 to 48</span></p>
-<p class="summary">About 110,000 people in 73 countries, EUR 11.5bn revenue. Thierry Breton (CEO 2008 to 2019) left for the European Commission; Elie Girard, engineer and former CFO, took over in November 2019 and hit COVID. His answer: Digital Transformation 2.0 plus the SPRING reorganisation.</p>
-<div class="grid">
-<div class="card t-process"><h4>Four pillars</h4><ul><li><b>Cloud:</b> Google Cloud partnership.</li><li><b>Data:</b> connected coolers, in-store analytics.</li><li><b>Cybersecurity:</b> six building blocks, "eyes everywhere".</li><li><b>Decarbonisation:</b> EcoAct carbon strategy.</li></ul></div>
-<div class="card t-evidence"><h4>SPRING</h4><p>From a matrix to six industry lines: Manufacturing; Financial Services and Insurance; Public Sector and Defense; Telecom, Media and Technology; Resources and Services; Healthcare and Life Sciences. Lighthouse customers and certifications made it credible.</p></div>
-<div class="card t-good"><h4>Bolt-ons</h4><p>Paladion (AI-supported managed security), EcoAct (carbon), a seed accelerator. Friction: staff attached to old structures; decarbonisation demand stronger in Europe than the US.</p></div>
-</div>
-<div class="scroll"><table class="stack"><thead><tr><th>Test</th><th>Problemistic search</th><th>Slack search</th></tr></thead><tbody>
-<tr><td>Trigger</td><td>COVID threatened delivery; remote work created urgent needs.</td><td>Resources to build options for future markets.</td></tr>
-<tr><td>Behaviour</td><td>Immediate cloud, data, security help, adapted by industry.</td><td>Paladion, EcoAct, the accelerator.</td></tr>
-<tr><td>SPRING link</td><td>Sector teams give fast, tailored client fixes.</td><td>Operational slack kept services running during the reorganisation.</td></tr>
-<tr><td>Result sought</td><td>Continuity and client retention.</td><td>Bigger solution stock and growth options.</td></tr>
-</tbody></table></div>
-<details><summary>The leaders and what each brought</summary><div class="in">
-<div class="scroll"><table class="stack"><thead><tr><th>Leader</th><th>Contribution</th><th>Trade-off</th></tr></thead><tbody>
-<tr><td>Elie Girard, CEO</td><td>Hands-on, analytical engineer; about nine months as deputy CEO first.</td><td>Credibility and grip on detail, but can slow delegated decisions.</td></tr>
-<tr><td>Thierry Breton, former CEO</td><td>Visionary, charismatic, mobilised expansion.</td><td>His legacy became the anchor colleagues judged Girard against.</td></tr>
-<tr><td>Nourdine Bihmane, Growing Markets</td><td>Backed Girard's style, worked with both CEOs.</td><td>Continuity, but can deepen dependence on the CEO.</td></tr>
-<tr><td>Zeina Zakhour, Cybersecurity CTO</td><td>Made security central to transformation.</td><td>Balance security spend against other growth.</td></tr>
-<tr><td>Adrian Gregory, Financial Services</td><td>Named the gap between Breton's and Girard's styles.</td><td>Surfaced execution friction.</td></tr>
-<tr><td>Rakesh Khanna, Syntel CEO</td><td>Client needs first.</td><td>Turn that into industry metrics.</td></tr>
-<tr><td>Jean-Philippe Poirault, TMT</td><td>Sector-specific solutions.</td><td>Keep reusable tools shared across sectors.</td></tr>
-</tbody></table></div>
-<p><b>Three schools on Atos (p. 8):</b> reductionist, Girard's technical lens may pull attention to familiar technical problems; pluralist, define who decides between CEO, vertical and capability heads; contextualist, a shared story of what changes, made credible by lighthouse clients.</p>
+<div class="shows"><span class="lab">What the case shows</span>
+<p>Atos, a large European IT services firm, got a new hands-on CEO, Elie Girard, in 2019, just before COVID. The crisis created a performance gap that triggered <b>problemistic search</b>: urgent cloud, data and security help for clients, and a reorganisation (called SPRING) into six industry groups. At the same time it used <b>slack</b> to buy and build new capabilities in security and decarbonisation, which is <b>slack search</b> building a solution stock.</p>
+<p>The case also contrasts a visionary CEO (Thierry Breton) with a hands-on one: the old leader's style became the anchor that staff judged the new one against.</p></div>
+<div class="cx t-evidence"><h3>How to answer an Atos question</h3>
+<p>Sort each move by what triggered it and what paid for it. A quick fix for a client because of COVID is problemistic search. An acquisition paid for by spare resources is slack search. Then say BTF explains the local fixes and bargaining, but a full reorganisation also needs dynamic capabilities (deliberately rebuilding resources) and the attention-based view (new industry groups changed which client needs leaders noticed).</p></div>
+<details><summary>Communities of practice, the Atos reading <span class="pg">p. 48</span></summary><div class="in">
+<p>A <b>community of practice</b> (Wenger and Snyder, 2000) is an informal group of people who share expertise in a field and learn from each other. Nobody assigns members; they join because they care about the topic, and the group lasts as long as it stays useful. It differs from a formal team (set by reporting lines), a project team (set up for one task with an end date) and an informal network (people passing on information). Managers cannot command such communities, but they can spot them, support them and measure their value. For Atos, the notes suggest keeping the industry groups and sponsoring cross-industry communities on cloud, data and security.</p>
 </div></details>
-<details><summary>Does BTF explain the radical change? Plus the execution plan</summary><div class="in">
-<p>BTF explains the crisis-triggered local fixes, bargaining, buffers and routines. A full matrix-to-industries reorganisation also needed deliberate leadership and reconfiguration: use <b>dynamic capabilities</b> (sense client shifts, seize through SPRING and partners, reconfigure with talent and acquisitions) and the <b>attention-based view</b> (new industry channels made client needs visible).</p>
-<p><b>Plan:</b> short term, cloud uptime and one escalation channel; medium term, sector pilots with lighthouse clients and certifications; long term, integrate acquisitions and measure retention, cross-sector reuse, security and energy efficiency.</p>
-<p><b>Classify any Atos move</b> by trigger, resources and horizon: a quick security upgrade for a client is problemistic; an acquisition to build managed security draws on slack.</p>
-</div></details>
-<details><summary>Reading for Atos: communities of practice (Wenger and Snyder, 2000) <span class="pg">p. 48</span></summary><div class="in">
-<p>A <b>community of practice</b> is an informal, self-organising group that learns around a shared domain and improves a joint practice. It lasts while members find it valuable.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Form</th><th>Purpose and members</th><th>Held together by</th></tr></thead><tbody>
-<tr><td>Community of practice</td><td>Build expertise; members self-select</td><td>Passion and identification; lasts while interest lasts</td></tr>
-<tr><td>Formal work group</td><td>Deliver a product; reporting lines</td><td>Job requirements, until reorganisation</td></tr>
-<tr><td>Project team</td><td>Defined task; assigned by management</td><td>Milestones and an end date</td></tr>
-<tr><td>Informal network</td><td>Pass on information; friends</td><td>Mutual needs</td></tr>
-</tbody></table></div>
-<p><b>Cases:</b> Hill's Pet Nutrition technicians replaced an unreliable conveyor; HP consultants standardised High Availability software. <b>Six benefits:</b> drive strategy (World Bank, 100-plus communities), create business (consultants at O'Hare), solve problems fast (Buckman Labs), transfer practice (Chrysler tech clubs), develop skills (IBM), retain talent (AMS). <b>Manage the paradox:</b> identify, support, assess; Shell, the US Veterans Administration, AMS (US$2 to 5m savings, over US$13m revenue from analysed stories).</p>
-<p><b>Atos application:</b> keep industry verticals, sponsor cross-vertical cloud, data and security communities, measure reuse and cycle time.</p>
-</div></details>
-<div class="recall">
-<details><summary>Atos's COVID response is which search?</summary><div class="in">Problemistic: an immediate threat to operations and client service.</div></details>
-<details><summary>EcoAct is which search?</summary><div class="in">Slack search: spare resources building future options.</div></details>
-<details><summary>What changes when a visionary CEO is followed by a hands-on one?</summary><div class="in">Compare how each directs attention, motivates and delegates; give one benefit and one risk each; recommend delegating day-to-day work under a common technical vision.</div></details>
-</div>
 <div class="row"><button data-done="s4">Mark done</button><a class="next" href="#s5">Next: overconfidence</a></div>
 </section>
 
+<!-- 5 -->
 <section class="sec rv" id="s5">
 <div class="num">5</div>
-<h2>Leaders overrate themselves, then blame the world</h2>
+<h2>Overconfidence and attribution</h2>
 <p class="sessions">Sessions 3 and 4 <span class="pg">pp. 10 to 11</span></p>
-<p class="summary">Overconfidence is the error before the result: too much faith in knowledge, skill, forecasts or control. Attribution is the story after the result. Ravi skips revision after doing well before (overconfidence), barely passes, then blames the paper (self-serving attribution).</p>
-<div class="grid">
-<div class="card t-risk"><span class="tag tg-r">Overestimation</span><h4>Too high</h4><p>Is ability, performance or control rated too high? Reliance Communications, Theranos. Check: base rates, independent validation.</p></div>
-<div class="card t-risk"><span class="tag tg-r">Overplacement</span><h4>Better than rivals</h4><p>Do we think we rank above competitors beyond the evidence? Flipkart versus Amazon; Theranos versus Quest and LabCorp.</p></div>
-<div class="card t-risk"><span class="tag tg-r">Overprecision</span><h4>Too certain</h4><p>Is the range too narrow? A precise Nano sales forecast. High demand is overestimation; the narrow band around it is overprecision.</p></div>
-</div>
-<div class="chain">
-<div><b>Antecedents</b>Repeated success (Airtel before Jio), leadership groupthink, underrating rivals (Micromax versus Xiaomi).</div>
-<div><b>Consequences</b>Too little innovation (Nokia India), over-expansion and leverage (Jet, RCom), market risk ignored (Kingfisher), scaling before testing (Theranos).</div>
-<div><b>Controls</b>Scenario planning (Infosys, ICICI), external challenge (Tata Sons), cognitive diversity (Wipro), learning culture (HDFC Bank), reference-class forecast, pre-mortem, stage gates.</div>
-</div>
-<div class="grid">
-<div class="card t-evidence"><h4>Fundamental attribution error</h4><p>Overweighting personal causes and underweighting the situation when judging <b>others</b>. Firm level: a board praises the CEO for growth that was really an industry rebound. Check: matched peers.</p></div>
-<div class="card t-evidence"><h4>Self-serving bias</h4><p>Credit for <b>own</b> success, blame outside for failure. Kingfisher pointed to fuel and regulation, Jet to fuel and competition, downplaying strategy, cost, leverage. Test the pattern across successes and failures.</p></div>
-<div class="card t-good"><h4>Diagnose before you fix</h4><ul><li><b>Post-mortem</b> (HUL): original forecast versus outcome.</li><li><b>Balanced scorecard</b> (Tata Steel).</li><li><b>SWOT and PESTEL</b> (Mahindra) so analysis does not stop at one shock or one weakness.</li></ul></div>
-</div>
-<p><b>Why they reinforce each other (p. 11):</b> overconfidence builds a fragile plan; a selective explanation of the failure protects the belief and delays learning. RCom, Future Group, Airtel's first reading of Jio; Satyam shows internal fraud needs investigating even when outside excuses circulate.</p>
-<details><summary>Worked examples: the premium airline and Jet Airways</summary><div class="in">
-<p><b>Airline (p. 10):</b> forecasts 90% load factor with a 1-point margin in a price-sensitive market and assumes it beats the low-cost leader. High load on thin data is overestimation, the narrow band is overprecision, beating the leader is overplacement. Fix: reforecast route by route, stress-test fuel and fares, cap losses in a pilot.</p>
-<p><b>Jet Airways (p. 11):</b> fuel and fares are real shocks. Compare rivals under the same shocks, then split route economics into fares, load, fuel, other cost and financing to see which choices magnified the shock. Use a team independent of the original plan.</p>
-</div></details>
-<div class="recall">
-<details><summary>"We will sell exactly 1.2 million units."</summary><div class="in">Overprecision.</div></details>
-<details><summary>Self-serving bias versus fundamental attribution error?</summary><div class="in">Self-serving is about your own outcomes; FAE is about explaining others' behaviour by their character.</div></details>
-<details><summary>Three overconfidence controls?</summary><div class="in">Any of: reference-class forecast, pre-mortem, stage gates, scenario planning, external challenge, cognitive diversity.</div></details>
-</div>
-<div class="row"><button data-done="s5">Mark done</button><a class="next" href="#s6">Next: four Indian cases</a></div>
+<p class="summary">These two biases sit on either side of a result. <b>Overconfidence</b> is the mistake before the result: too much faith in your own knowledge, skill or forecast. <b>Attribution bias</b> is the mistake after the result: a distorted story about what caused it. Together they stop a firm from learning.</p>
+
+<div class="cx t-risk"><h3>Three kinds of overconfidence</h3>
+<p><b>Overestimation:</b> rating your own ability, performance or control too high.</p>
+<p><b>Overplacement:</b> believing you are better than your rivals when the evidence does not show it.</p>
+<p><b>Overprecision:</b> being too sure, so your forecast range is far too narrow. "We will sell exactly this many" is overprecision; "we will sell a lot" is overestimation.</p>
+<p><span class="lab">Why it happens</span>Repeated past success, a leadership team that agrees too easily (groupthink), and underrating competitors.</p>
+<p><span class="lab">What it leads to</span>Too little innovation, over-expansion funded by debt, ignoring market risk, and scaling a product before it is tested.</p>
+<p><span class="lab">How to control it</span>A <b>reference-class forecast</b> (check how similar past projects actually turned out), a <b>pre-mortem</b> (imagine the plan has failed and ask why), <b>stage gates</b> (release money in steps only when evidence arrives), scenario planning, outside challenge and diverse teams.</p></div>
+
+<div class="cx t-evidence"><h3>Two attribution biases</h3>
+<p><b>Fundamental attribution error:</b> when explaining <i>someone else's</i> result, giving too much weight to their personality or skill and too little to the situation. A board praising a CEO for growth that really came from the whole industry recovering is this error.</p>
+<p><b>Self-serving bias:</b> taking credit for <i>your own</i> successes and blaming outside forces for your failures.</p>
+<p><span class="lab">In the exam</span>Do not mix them up: self-serving is about your own outcomes; the fundamental attribution error is about judging others. To test a self-serving claim such as "fuel prices ruined us", compare rivals who faced the same shock, and break the result into its parts to see which internal choices made the shock worse.</p></div>
+
+<div class="links"><span class="lab">How they connect</span><p>Overconfidence produces a fragile plan. When it fails, a self-serving explanation protects the leader's belief, so the plan is not revised and the next decision repeats the mistake. Controls that help: a post-mortem comparing the forecast with the outcome, a balanced scorecard, and SWOT or PESTEL analysis so the explanation does not stop at one cause.</p></div>
+<div class="row"><button data-done="s5">Mark done</button><a class="next" href="#s6">Next: Indian cases</a></div>
 </section>
 
+<!-- 6 -->
 <section class="sec rv" id="s6">
 <div class="num">6</div>
-<h2>Four Indian cases, one sequence</h2>
+<h2>The four Indian cases</h2>
 <p class="sessions">Sessions 3 and 4 <span class="pg">pp. 12, 49</span></p>
-<p class="summary">Confidence from an earlier strength, a bet on continued success, missed warning signals, late revision of assumptions. Each case has its own missed warning.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Case</th><th>The bet and the missed warning</th><th>Blame, outcome, better move</th></tr></thead><tbody>
-<tr><td><b>Kingfisher</b> (Vijay Mallya)</td><td>Premium service in a price-sensitive market; bought low-cost Air Deccan and changed its positioning. Warning: <b>price sensitivity</b>, fuel.</td><td>Blamed fuel and regulation. Grounded 2012, over Rs 7,000 crore debt. Keep low-cost where route economics justify it; test premium demand.</td></tr>
-<tr><td><b>Reliance Communications</b> (Anil Ambani)</td><td>Expanded on debt, underinvested in new technology. Warning: <b>technological substitution</b> to 4G, Jio and Airtel.</td><td>Insolvency 2019, about Rs 45,000 crore. Stage early 4G investment, cut leverage.</td></tr>
-<tr><td><b>Jet Airways</b> (Naresh Goyal)</td><td>Growth at home and abroad despite rising cost and low-cost rivals; copied parts of IndiGo. Warning: <b>route cost, competition and leverage together</b>.</td><td>Blamed fuel and competition. Suspended 2019, about Rs 8,500 crore. Restructure debt, keep viable routes.</td></tr>
-<tr><td><b>Tata Nano</b> (Ratan Tata)</td><td>Low price would drive demand. Warning: <b>what cheap meant</b> to aspirational buyers (status, safety, quality).</td><td>Weak demand; last built December 2018. Pilot "practical mobility" messaging, test safety perceptions.</td></tr>
-</tbody></table></div>
-<div class="trap"><b>Exam comparison.</b> Kingfisher and Nano are the same customer-understanding failure from opposite ends: Kingfisher overvalued premium in a cost-sensitive market, Nano overvalued cheapest in an aspirational one.</div>
+<div class="shows"><span class="lab">What the cases show</span>
+<p>Kingfisher Airlines, Reliance Communications, Jet Airways and the Tata Nano all followed the same sequence: confidence from an earlier success, a big bet that the success would continue, warning signs that were missed, and a late change of course. Each missed a different warning. Kingfisher missed that Indian flyers are price-sensitive. RCom missed the shift to 4G. Jet missed how rising costs, competition and debt combined. The Nano missed that buyers did not want the "cheapest car" label.</p></div>
+<div class="cx t-evidence"><h3>How to answer</h3>
+<p>Name the sequence, then the specific missed warning, then the bias (usually overconfidence before, self-serving attribution after). Note that Kingfisher and the Nano are mirror images: one overvalued premium in a price-sensitive market, the other overvalued cheapness in an aspirational one.</p></div>
 <div class="row"><button data-done="s6">Mark done</button><a class="next" href="#s7">Next: Theranos</a></div>
 </section>
 
+<!-- 7 -->
 <section class="sec rv" id="s7">
 <div class="num">7</div>
-<h2>Theranos: the commitment outran the evidence</h2>
+<h2>Theranos</h2>
 <p class="sessions">Sessions 3 and 4 case <span class="pg">pp. 13 to 14, 49</span></p>
-<p class="summary">Founded 2003 by Elizabeth Holmes, 19, after leaving Stanford. Promise: many tests from a finger prick via the Nanotainer and the Edison analyser (claims up to 240 tests). Overconfidence explains the timing, self-serving attribution the slow repair, weak oversight and suppressed voice why warnings never landed.</p>
-<div class="chain">
-<div><b>2013 to 15: rollout</b>Walgreens centres; Safeway spent about $350m on clinics. About $1.4bn raised, valuation up to $10bn, Holmes worth $4.5bn on paper. Board: Kissinger, Shultz, Perry.</div>
-<div><b>2015: exposed</b>John Carreyrou (WSJ): much testing ran on conventional Siemens machines; inaccurate Edison results; retaliation against staff.</div>
-<div><b>2016: regulators</b>FDA cleared one herpes test; CMS found serious lab deficiencies.</div>
-<div><b>2018 to 22: collapse</b>SEC: over $700m raised through misrepresentation (Holmes, Balwani). January 2022: Holmes guilty on one conspiracy and three wire-fraud counts.</div>
-</div>
-<div class="grid">
-<div class="card t-risk"><h4>Bias diagnosis</h4><ul><li><b>Overestimation:</b> prototype to broad reliable testing.</li><li><b>Overprecision:</b> public certainty despite inconsistent internal results.</li><li><b>Overplacement:</b> above Quest and LabCorp without validation.</li><li><b>Self-serving attribution:</b> credit to vision, blame on media, regulators, "disgruntled" staff.</li><li><b>Group effects:</b> halo from prestigious board, deference, information asymmetry.</li></ul></div>
-<div class="card t-good"><h4>What should have stopped rollout?</h4><p>Prespecified checks for independent validation, regulator readiness, reliable results, quality oversight. A qualified committee with power to pause; data shared with partners; complaints escalated without retaliation.</p></div>
-<div class="card t-evidence"><h4>Bias is not fraud</h4><p>Biases and deliberate misrepresentation are different mechanisms. Fraud needs evidence of conduct and the legal elements. Say this in the exam.</p></div>
-</div>
-<details><summary>Stakeholder role-play table</summary><div class="in">
-<div class="scroll"><table class="stack"><thead><tr><th>Role</th><th>Priority in the case</th><th>Evidence-based action</th></tr></thead><tbody>
-<tr><td>Holmes</td><td>Defend the vision</td><td>Pause claims, disclose real validation status</td></tr>
-<tr><td>Investors and backers</td><td>Protect capital</td><td>Independent technical diligence; tranches tied to milestones</td></tr>
-<tr><td>Employees and whistleblowers</td><td>Raise or protect</td><td>Protected channels; escalation outside the executive chain</td></tr>
-<tr><td>Walgreens and Safeway</td><td>Customers and reputation</td><td>Require verified performance; halt testing that fails</td></tr>
-<tr><td>FDA and CMS</td><td>Protect health</td><td>Evidence suited to each remit; remedies</td></tr>
-<tr><td>Journalists</td><td>Public interest</td><td>Corroborate, seek responses, publish substantiated findings</td></tr>
-</tbody></table></div>
-<p><b>Other sector:</b> an enterprise AI startup showing a curated demo. The buyer demands independent error rates, a small reversible pilot and someone who can stop deployment.</p>
-</div></details>
-<div class="recall">
-<details><summary>Theranos claiming superiority over Quest and LabCorp.</summary><div class="in">Overplacement.</div></details>
-<details><summary>Blaming the WSJ and regulators for setbacks.</summary><div class="in">Self-serving attribution.</div></details>
-<details><summary>One-line exam conclusion?</summary><div class="in">The central error was letting commercial commitment outrun the evidence.</div></details>
-</div>
+<div class="shows"><span class="lab">What the case shows</span>
+<p>Theranos, founded by Elizabeth Holmes, claimed it could run many blood tests from a finger prick. It raised large sums and launched with Walgreens and Safeway before its technology was proven. A 2015 Wall Street Journal investigation showed much of the testing ran on ordinary machines and results were unreliable; regulators then acted and Holmes was convicted of fraud in 2022. The notes' conclusion: the commitment outran the evidence.</p></div>
+<div class="cx t-risk"><h3>How to answer</h3>
+<p>Diagnose all three types of overconfidence: overestimation (a prototype treated as a working product), overprecision (public certainty despite inconsistent results) and overplacement (claiming to beat established lab companies). Add self-serving attribution (blaming journalists and regulators), and group effects: a famous board created a halo, staff deferred to authority, and information was kept secret.</p>
+<p><span class="lab">The trap to avoid</span>Bias and fraud are different. Bias is an honest error of judgement; fraud is deliberate deception and needs legal proof. Say both were present but are separate mechanisms.</p>
+<p><span class="lab">What should have stopped it</span>Checks agreed in advance: independent validation, regulatory approval and reliable results before rollout, with a qualified committee able to pause the launch and protected channels for staff to raise concerns.</p></div>
 <div class="row"><button data-done="s7">Mark done</button><a class="next" href="#s8">Next: prospect theory</a></div>
 </section>
 
+<!-- 8 -->
 <section class="sec rv" id="s8">
 <div class="num">8</div>
-<h2>Losses hurt more, and the target decides what counts as a loss</h2>
-<p class="sessions">Sessions 5 and 6 <span class="pg">pp. 15 to 16, 49</span></p>
-<p class="summary">Prospect theory (Kahneman and Tversky, 1979): people edit a choice into gains and losses from a reference point, then evaluate it with decision weights. Reference dependence: the same Rs 95 crore is a loss against a Rs 100 crore target and a gain against last year's Rs 90 crore.</p>
-<figure class="visual"><svg viewBox="0 0 700 260" role="img" aria-label="Prospect theory value function">
+<h2>Prospect theory and reference points</h2>
+<p class="sessions">Sessions 5 and 6 <span class="pg">pp. 15 to 16</span></p>
+<p class="summary">Prospect theory (Kahneman and Tversky, 1979) describes how people really choose under risk. They do not judge outcomes by their final wealth. They judge them as <b>gains or losses compared with a reference point</b>, and losses feel stronger than gains of the same size. This explains why the same person can be careful in one situation and reckless in another.</p>
+<div class="visual"><svg viewBox="0 0 700 260" role="img" aria-label="Prospect theory value function">
 <line x1="40" y1="130" x2="660" y2="130" stroke="var(--soft)"/><line x1="350" y1="20" x2="350" y2="245" stroke="var(--soft)"/>
 <path class="flow" d="M350 130 C 400 80 520 58 650 48" fill="none" stroke="var(--good)" stroke-width="3.5"/>
 <path class="flow" style="animation-delay:.4s" d="M350 130 C 320 215 220 236 50 244" fill="none" stroke="var(--risk)" stroke-width="3.5"/>
-<circle cx="350" cy="130" r="7" fill="var(--ink)" class="pulse"/>
-<text x="600" y="150" class="s">gains</text><text x="60" y="150" class="s">losses</text><text x="360" y="30" class="s">felt value</text>
-<text x="470" y="98">concave: protect sure gains</text>
-<text x="70" y="205">convex and steeper: gamble to avoid a sure loss</text>
+<circle cx="350" cy="130" r="7" fill="var(--ink)"/>
+<text x="600" y="150" class="s">gains</text><text x="60" y="150" class="s">losses</text><text x="360" y="30" class="s">how it feels</text>
+<text x="450" y="98">gains: play safe</text>
+<text x="70" y="205">losses: steeper, so gamble to escape them</text>
 <text x="360" y="120" class="s">reference point</text>
-</svg><figcaption>Loss side steeper near the reference; sensitivity fades further out (Rs 100 to 200 feels bigger than Rs 1,000 to 1,100).</figcaption></figure>
-<div class="grid">
-<div class="card t-risk"><h4>Loss aversion</h4><p>Losing Rs 100 outweighs gaining Rs 100. Flipkart's limited-time discount frames delay as a loss; LIC makes the loss salient.</p></div>
-<div class="card t-process"><h4>Framing</h4><p>90% success versus 10% failure. Tata and JLR: "global foothold" or "struggling business". Jio: big spend framed against market leadership.</p></div>
-<div class="card t-evidence"><h4>Probability weighting</h4><p>Small chances overweighted, moderate to high ones underweighted, certainty special. An Ola-like plan overweights a small chance of leadership; insurance against rare severe loss feels attractive.</p></div>
-</div>
-<div class="case"><h4>Worked: the FMCG organic-snacks poll <span class="pg">p. 15</span></h4>
-<p>Both plans cost Rs 100 crore. Risky: 50% chance of +Rs 50 crore, 50% of minus Rs 20 crore, so expected profit Rs 15 crore.</p>
-<div class="spec">
-<div><span>Sure Rs 15 cr: risky</span><i style="background:var(--risk);width:57.7%"></i></div>
-<div><span>Sure Rs 15 cr: sure</span><i style="background:var(--process);width:42.3%"></i></div>
-<div><span>Sure Rs 2 cr: risky</span><i style="background:var(--risk);width:89.7%"></i></div>
-<div><span>Sure Rs 2 cr: sure</span><i style="background:var(--process);width:10.3%"></i></div>
-</div>
-<p>57.7% risky of 26 people, then 89.7% risky of 29 when the sure option fell to Rs 2 crore. Different samples, so no claim about individuals changing. <b>Exam point:</b> equal expected value does not mean equal risk; a CFO also checks capital limits, the chance of failure and piloting first.</p>
-</div>
-<div class="case"><h4>Worked: the Rs 100 crore sales target <span class="pg">p. 16</span></h4>
-<div class="scroll"><table class="stack"><thead><tr><th>Measure</th><th>Stay at Rs 95 cr</th><th>Spend Rs 5 cr on a push</th></tr></thead><tbody>
-<tr><td>Versus target</td><td>Certain Rs 5 cr shortfall</td><td>50%: +Rs 10 cr (Rs 110 cr); 50%: minus Rs 5 cr</td></tr>
-<tr><td>Expected sales</td><td>Rs 95 cr</td><td>0.5 x 110 + 0.5 x 95 = Rs 102.5 cr</td></tr>
-<tr><td>Extra sales and cost</td><td>0 and 0</td><td>Rs 7.5 cr extra sales, Rs 5 cr cost</td></tr>
-<tr><td>Chance of hitting target</td><td>0%</td><td>50%</td></tr>
-</tbody></table></div>
-<p><b>Break-even:</b> 7.5 x m = 5, so m = 66.7% contribution margin. At 40% margin the push loses Rs 2 crore in expected contribution. The target makes the gamble feel right; the economics may say hold or pilot. Poll: 80% (of 25) and 80.8% (of 26) chose the push; too small a difference to show a framing effect.</p>
-</div>
-<details><summary>Moving reference points and the Mahindra XUV700 prompt</summary><div class="in">
-<p>Common reference points: a target, the status quo, past performance, expectations, peers. They move: Tata and JLR's global ambition, Kingfisher comparing itself with international premium carriers, Infosys benchmarking pay. A peer benchmark only helps if it matches market, business model and role.</p>
-<p>The 2024 Mahindra XUV700 visual: a buyer can judge the price against a rival SUV, a prior model or a feature set; test the same price against different accurate comparisons.</p>
-<p><b>Case answer shape:</b> state the reference point, translate outcomes into gains and losses, then test whether the risk is financially justified.</p>
-</div></details>
-<div class="recall">
-<details><summary>Manager at Rs 95 crore against Rs 100 crore bets on a campaign.</summary><div class="in">Reference dependence plus prospect theory: risk seeking in the loss domain.</div></details>
-<details><summary>Break-even margin for the Rs 5 crore push?</summary><div class="in">66.7% (Rs 5 crore divided by Rs 7.5 crore expected extra sales).</div></details>
-<details><summary>Expected value versus risk preference?</summary><div class="in">EV is the average payoff; risk preference adds dispersion, the reference point and subjective weights.</div></details>
-</div>
+</svg><figcaption>The curve is steeper for losses than for gains, and both flatten as amounts get larger.</figcaption></div>
+
+<div class="cx t-process"><h3>Reference point</h3>
+<p><span class="lab">What it is</span>The benchmark people use to decide whether a result is a gain or a loss: a target, last year's result, expectations or a rival's figure.</p>
+<p><span class="lab">Why it matters</span>The same result can feel like success or failure depending on the benchmark. Sales of 95 feel like a loss against a target of 100 and a gain against last year's 90.</p>
+<p><span class="lab">In the exam</span>Always start by naming the reference point, then translate each outcome into a gain or a loss against it.</p></div>
+
+<div class="cx t-risk"><h3>Loss aversion</h3>
+<p><span class="lab">What it is</span>A loss hurts more than an equal gain pleases.</p>
+<p><span class="lab">What it causes</span>Below the reference point, people take bigger risks to avoid locking in a sure loss (risk seeking). Above it, they play safe to protect a sure gain (risk averse).</p></div>
+
+<div class="cx t-evidence"><h3>Diminishing sensitivity, framing and probability weighting</h3>
+<p><b>Diminishing sensitivity:</b> the first rupees of a gain or loss feel bigger than later ones; going from 100 to 200 feels larger than going from 1,000 to 1,100.</p>
+<p><b>Framing:</b> describing the same facts as a gain or as a loss changes the choice ("90% success" versus "10% failure").</p>
+<p><b>Probability weighting:</b> people overweight small chances (which is why lotteries and insurance appeal) and underweight moderate to high ones; a certain outcome feels special.</p></div>
+
+<div class="cx t-good"><h3>Expected value versus risk preference: the method for the numerical questions</h3>
+<p><span class="lab">What it is</span><b>Expected value</b> is the probability-weighted average payoff: multiply each outcome by its chance and add them. Two options can have the same expected value but very different risk.</p>
+<p><span class="lab">How to answer</span>First compute the expected value of each option. Then explain that people still prefer one because of where the reference point sits, and that a sensible manager also checks the cost, the chance of failure and whether a small pilot is possible.</p>
+<p><span class="lab">The break-even test</span>If a campaign costs a fixed amount and is expected to add some extra sales, it only pays if the profit margin on those extra sales covers the cost. Break-even margin = cost divided by expected extra sales. In the notes' exercise, a cost of 5 against expected extra sales of 7.5 needs a margin of 66.7%; below that, chasing the target loses money even though it "feels" right.</p></div>
 <div class="row"><button data-done="s8">Mark done</button><a class="next" href="#s9">Next: social comparison</a></div>
 </section>
 
+<!-- 9 -->
 <section class="sec rv" id="s9">
 <div class="num">9</div>
-<h2>Who you compare with becomes your reference point</h2>
+<h2>Social comparison</h2>
 <p class="sessions">Session 7 <span class="pg">p. 17</span></p>
-<p class="summary">Festinger's social comparison theory (1954): people judge ability and performance against others. Firms judge against rivals, employees judge pay against peers. The chosen peer decides whether the same result feels like success or shortfall.</p>
-<div class="grid">
-<div class="card t-process"><span class="tag tg-p">Upward</span><h4>Against a better performer</h4><p>Bajaj against Hero MotoCorp, leading to the Pulsar. Reveals best practice; an unrealistic gap breeds discouragement or a reckless catch-up bet.</p></div>
-<div class="card t-good"><span class="tag tg-g">Downward</span><h4>Against a weaker one</h4><p>Airtel against BSNL. Builds confidence; breeds complacency if the next real rival is moving faster.</p></div>
-<div class="card t-evidence"><span class="tag tg-e">Comparable</span><h4>Matched peers</h4><p>Infosys benchmarks pay against TCS and Wipro. More relevant; calibrate for skills, geography, pay mix.</p></div>
-</div>
-<div class="trap"><b>Imitation trap.</b> Jet Airways copied visible parts of IndiGo's low-cost model without its cost base, fleet and routines. Benchmark the capability behind the practice, not the practice.</div>
-<div class="scroll"><table class="stack"><thead><tr><th>Concept</th><th>Question it answers</th><th>Illustration</th></tr></thead><tbody>
-<tr><td>Reference dependence</td><td>Compared with what is this a gain or a loss?</td><td>Rs 95 crore against a Rs 100 crore target</td></tr>
-<tr><td>Prospect theory</td><td>How does that frame change risky choice?</td><td>Prefer a campaign that might erase the shortfall</td></tr>
-<tr><td>Social comparison</td><td>Who supplies the benchmark, and why that peer?</td><td>A rival at Rs 110 crore raises the bar</td></tr>
-</tbody></table></div>
-<details><summary>Employees, fairness and "should we follow the leader?"</summary><div class="in">
-<p>Upward comparison motivates when the path to better pay is visible; meaningful peers can also expose inequity. Compare pay bands by job family and level, explain development routes, track retention and engagement.</p>
-<p><b>Case question:</b> should we follow the market leader? Name the peer, what it does better and which complementary capabilities make it work; pilot one practice; use several peers so one rival's number is not the only acceptable outcome.</p>
-</div></details>
+<p class="summary">Social comparison theory (Festinger, 1954) says people judge their own performance by comparing themselves with others. Firms do the same with rivals, and employees do it with their pay. Whoever you choose to compare with becomes your reference point, so the choice of peer decides whether a result feels like success or failure.</p>
+<div class="cx t-process"><h3>Three directions of comparison</h3>
+<p><b>Upward:</b> comparing with someone better. It shows what is possible and motivates, but an unrealistic gap can lead to discouragement or a reckless bet to catch up.</p>
+<p><b>Downward:</b> comparing with someone worse. It builds confidence, but can breed complacency.</p>
+<p><b>With comparable peers:</b> comparing with similar firms. It is the most useful, as long as you adjust for real differences.</p></div>
+<div class="cx t-risk"><h3>The imitation trap</h3>
+<p><span class="lab">What it is</span>Copying the visible practices of a successful rival without the hidden capabilities that make them work, such as its cost base or routines.</p>
+<p><span class="lab">In the exam</span>Asked "should we follow the market leader?", name what the leader does better, which underlying capabilities make it work, whether you have them, and suggest piloting one practice first.</p></div>
+<div class="links"><span class="lab">How Sections 8 and 9 connect</span><p>Reference dependence asks "compared with what is this a gain or a loss?" Prospect theory explains how that changes risk-taking. Social comparison explains where the benchmark comes from: a rival raises the bar, and the firm then feels below it.</p></div>
 <div class="row"><button data-done="s9">Mark done</button><a class="next" href="#s10">Next: Facebook</a></div>
 </section>
 
+<!-- 10 -->
 <section class="sec rv" id="s10">
 <div class="num">10</div>
-<h2>Facebook: a network that became a news gatekeeper</h2>
-<p class="sessions">Sessions 5 to 7 case, Wells and Winkler <span class="pg">pp. 50 to 53</span></p>
-<p class="summary">After Trump's November 2016 win, false stories on News Feed and Trending were blamed. Zuckerberg first dismissed it (under 1% of content, on all sides). The case asks: passing controversy or a problem built into the design and business model? Your notes' answer: fundamental.</p>
-<div class="grid">
-<div class="card t-risk"><h4>Why false stories spread</h4><ul><li><b>Confirmation bias</b> and <b>filter bubbles</b> (personalisation narrows exposure).</li><li><b>Echo chambers:</b> similar people reinforce each other.</li><li><b>Social proof:</b> likes and shares look like credibility.</li><li>Small groups (5 to 20) and communities (about 150): credibility borrowed from the sender.</li><li>Emotion (pride, indignation) gives weak stories reach.</li></ul></div>
-<div class="card t-process"><h4>How the course reads it</h4><ul><li><b>Attention-based view:</b> what Facebook sees depends on dashboards and review channels; if reviews reward shares and time spent, misleading high-engagement stories look like success.</li><li><b>Theory of the firm:</b> election criticism triggers problemistic search; protected monitoring capacity enables slack search before the next crisis.</li></ul></div>
-<div class="card t-india"><h4>Numbers that matter</h4><ul><li>Revenue $3.71bn (2011) to $27.64bn (2016); 2016 net income $10.22bn.</li><li>1.86bn monthly users, 1.23bn daily (about 66%).</li><li>Pew 2016: 66% of US users get news there.</li><li>BuzzFeed: 38% of right-leaning, 19% of left-leaning hyperpartisan posts mixed or false.</li><li>Sept 2017: about $100,000 on 3,000 ads from about 470 inauthentic accounts.</li></ul></div>
-</div>
-<details><summary>Growth phases, business model and culture <span class="pg">pp. 50 to 51</span></summary><div class="in">
-<p><b>2003 to 05:</b> Facemash taken down; Thefacebook at Harvard, February 2004, campus email and controlled access; about six million users by late 2005. <b>2006 to 09:</b> News Feed (privacy protests), Platform, Connect, Sandberg from 2008, Like, FarmVille. <b>2010 to 14:</b> mobile shift, Instagram ($1bn, 2012), WhatsApp, Oculus, Trending. <b>2015 to 17:</b> Instant Articles (publishers keep 100% of own ad sales, 70% if Facebook sells), Marketplace, Workplace.</p>
-<p><b>Model:</b> free access grows the network; ads monetise attention; friends pull users back, which attracts publishers and advertisers. Risk: ranking rewards reaction. IPO May 2012 at $38, fell to about $17.73 later in 2012. Network intuition: broadcast value grows with users, one-to-one with the square, groups faster still.</p>
-<p><b>Culture:</b> bootcamp, hackathons, small teams (Like, Chat, Timeline came from these). A system tuned to iterate fast needs an explicit review of societal effects.</p>
-</div></details>
-<details><summary>Worked answers: the election, responsibility, China, global impact <span class="pg">pp. 52 to 53</span></summary><div class="in">
-<p><b>Did Facebook elect Trump?</b> Not provable from the case: you would need exposure, belief or vote change and a counterfactual. A small site-wide share can still be concentrated in some groups.</p>
-<p><b>Responsibility:</b> proportionate to its influence over ranking, ads and enforcement. Transparent rules, independent fact-checking, appeals; cut money to repeat deceivers; separate removal, warning, reduced reach and ad ineligibility; least intrusive response that works.</p>
-<p><b>Separate three things:</b> contested opinion, verifiably false claims, coordinated inauthentic behaviour.</p>
-<p><b>China</b> (blocked since 2009; Colorful Balloons in 2017): unconditional localisation (access, but hidden state restrictions), transparent bounded partnership (explicit rules, exit criteria), or defer (protects mission, forgoes scale).</p>
-<p><b>Timeline of challenges:</b> May 2016 Trending bias claims; August 2016 napalm photo removed then restored; November 2016 fake-news publishers barred from ads, CrowdTangle bought; 2017 "Building Global Community" letter, 30,000 accounts suspended in France.</p>
-<p><b>Media frames:</b> press, broadcast, common carrier, internet platform. Zuckerberg: "a technology company". Its ranking, rules and ads still govern distribution.</p>
-</div></details>
-<div class="recall">
-<details><summary>Filter bubble versus echo chamber?</summary><div class="in">Filter bubble: personalisation narrows what you see. Echo chamber: similar people and sources keep reinforcing each other.</div></details>
-<details><summary>Temporary or fundamental?</summary><div class="in">Fundamental: engagement-based ranking, ads and cheap sharing reward emotional material, at huge scale.</div></details>
-</div>
+<h2>Facebook and fake news</h2>
+<p class="sessions">Sessions 5 to 7 case <span class="pg">pp. 50 to 53</span></p>
+<div class="shows"><span class="lab">What the case shows</span>
+<p>After the 2016 US election, Facebook was accused of spreading false news. Mark Zuckerberg first dismissed the claim. The case asks whether this was a passing controversy or a problem built into Facebook's design and business model. The notes' answer: built in, because a system that ranks posts by how much reaction they get will reward emotional and misleading stories.</p></div>
+<div class="cx t-risk"><h3>The concepts to explain</h3>
+<p><b>Confirmation bias:</b> people share stories that fit what they already believe.</p>
+<p><b>Filter bubble:</b> personalised feeds show each user more of what they already like, so they see a narrower range of views.</p>
+<p><b>Echo chamber:</b> similar people repeat and reinforce each other's views.</p>
+<p><b>Social proof:</b> many likes and shares make a story look credible, whether or not it is true.</p>
+<p><span class="lab">In the exam</span>Link to the course: the attention-based view says Facebook's leaders saw what their dashboards measured (engagement), so harm was not noticed; the theory of the firm says public criticism triggered problemistic search. On responsibility, argue it is proportional to Facebook's control over ranking, ads and rules, and separate three things: contested opinion, clearly false claims, and coordinated fake accounts.</p></div>
 <div class="row"><button data-done="s10">Mark done</button><a class="next" href="#s11">Next: time</a></div>
 </section>
 
+<!-- 11 -->
 <section class="sec rv" id="s11">
 <div class="num">11</div>
 <h2>Time orientation and the strategy diamond</h2>
 <p class="sessions">Session 8 <span class="pg">p. 18</span></p>
-<p class="summary">Past focus uses history (or anchors on an outdated model). Present focus reads live signals (or turns myopic). Future focus anticipates (or overinvests). Short, medium and long term are when results land; past, present and future are where attention points.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Diamond element (Hambrick and Fredrickson)</th><th>Question</th><th>Choices</th></tr></thead><tbody>
-<tr><td>Arenas</td><td>Where will we be active?</td><td>Products, segments, geographies, technologies, value-chain stages</td></tr>
-<tr><td>Vehicles</td><td>How will we get there?</td><td>Build, joint venture, licence, franchise, acquire</td></tr>
-<tr><td>Differentiators</td><td>How will we win?</td><td>Brand, customisation, price, styling, reliability, service</td></tr>
-<tr><td>Staging</td><td>Speed and sequence?</td><td>Pace of expansion, order of launches</td></tr>
-<tr><td>Economic logic</td><td>How do we earn returns?</td><td>Scale, scope, replication, or premium from uniqueness</td></tr>
-</tbody></table></div>
-<div class="grid">
-<div class="card t-process"><h4>Apple staging</h4><p>iPod 2001 with iTunes, then iPhone 2007 (phone, widescreen iPod, internet). Device plus ecosystem, then carry capabilities into a new arena.</p></div>
-<div class="card t-india"><h4>Biocon Biologics</h4><p>Bought Viatris' biosimilars business, late 2022 (the vehicle), then consolidated (the staging). FY24: Rs 8,824.2 crore revenue, 58% growth.</p></div>
-<div class="card t-good"><h4>Case question</h4><p>Entering three markets at once? Link arenas and vehicles to capabilities, order the commitments, pilot first, use stage gates so uncertainty does not stall everything.</p></div>
-</div>
-<div class="row"><button data-done="s11">Mark done</button><a class="next" href="#s12">Next: Admont</a></div>
+<p class="summary">Managers differ in where they point their attention in time. A <b>past</b> focus learns from history but can anchor on an outdated model. A <b>present</b> focus reacts to current signals but can become short-sighted. A <b>future</b> focus anticipates change but can overinvest in guesses. This is different from the short, medium and long term, which describe when results arrive, not where attention points.</p>
+<div class="cx t-process"><h3>The strategy diamond (Hambrick and Fredrickson)</h3>
+<p>A complete strategy answers five questions. <b>Arenas:</b> where will we compete (products, customers, regions)? <b>Vehicles:</b> how will we get there (build, partner, acquire)? <b>Differentiators:</b> how will we win (price, brand, quality, service)? <b>Staging:</b> in what order and how fast? <b>Economic logic:</b> how will we make money (low cost through scale, or premium prices)?</p>
+<p><span class="lab">Why it is in a session on time</span>Staging is the time element: the order of moves matters as much as the moves. In the exam, when a firm wants to do several things at once, recommend an order, a pilot first and checkpoints before committing more.</p></div>
+<div class="row"><button data-done="s11">Mark done</button><a class="next" href="#s12">Next: Admont and Das</a></div>
 </section>
 
+<!-- 12 -->
 <section class="sec rv" id="s12">
 <div class="num">12</div>
-<h2>Admont: a 950-year-old monastery deciding about a sawmill</h2>
-<p class="sessions">Session 8 case and the Das reading <span class="pg">pp. 19, 28 to 32</span></p>
-<p class="summary">February 2015. Business director Helmuth Neuner must keep STIA Holzindustrie viable for a decade: two years of losses, cheap Asian imports, costly Austrian labour, volatile orders. STIA does not need to pay dividends, but it must fund its own renewal. The answer: protect cash now, pilot premium acoustic panels, scale only on evidence.</p>
-<div class="chain">
-<div><b>1074 to 1945</b>Founded 1074 by Saint Hemma's endowment. Forestry and a Slovenian vineyard (1139). 1930s timber crash forced art sales; Nazi expropriation 1939 to 1945.</div>
-<div><b>Postwar to 1970s</b>Hydro, utilities, ski lifts, care, real estate. STIA 1972 (13 staff). DANA doors 1973, fully owned 1979.</div>
-<div><b>1994 to 2005</b>Neuner director from 1994 after taking DANA over 60% of Austria. DANA a EUR 50m-plus business; sold 2005 because global growth needed capital the monks did not want to commit.</div>
-<div><b>Real estate and wine</b>Property yields 5 to 6% against under 1% for forestry; started as 30 to 35% junior partner. Dveri Pax vineyard: about EUR 12m, 300,000 litres a year, still unprofitable.</div>
-</div>
-<div class="grid">
-<div class="card t-india"><h4>STIA numbers</h4><ul><li>EUR 50m sales 2014, over 330 staff, largest business.</li><li>2013 markets: Austria 33%, Germany 24%, Italy 17%, Switzerland 9%.</li><li>Revenue EUR 48.5m to 47.1m in 2013; pre-tax about minus EUR 0.1m, then minus EUR 2.0m.</li><li>Bank debt fell 10.8 to 4.2, but affiliate obligations rose 16.4 to 21.8 and equity fell: lower bank debt overstates health.</li></ul></div>
-<div class="card t-evidence"><h4>The Benedictine rule</h4><p><i>Ora et labora et lege:</i> pray, work, read. Business funds 26 parishes, a 550-plus student school, a care home, a museum (about 80,000 visitors); about 600 jobs near a village of 2,500. Act now for distant benefit, avoid waste and excessive thrift. No derivatives or currency speculation.</p></div>
-<div class="card t-good"><h4>Recommendation</h4><p>Keep and reposition STIA with conditions. Cost work, idea cards, tighter stock. No commodity price war. Test acoustic panels with concert halls, architects, premium homes; gate on willingness to pay, repeat orders, contribution, cash burn. If it misses: partner, license, ring-fence, exit plan.</p></div>
-</div>
-<details><summary>Six class perspectives and the five model answers <span class="pg">pp. 19, 32</span></summary><div class="in">
-<div class="scroll"><table class="stack"><thead><tr><th>Lens</th><th>First action</th><th>Risk</th></tr></thead><tbody>
-<tr><td>Short-term</td><td>Cut inventory, price orders properly</td><td>Cutting skills and quality</td></tr>
-<tr><td>Long-term</td><td>Staged premium product development</td><td>Slow payback</td></tr>
-<tr><td>Past-focused</td><td>Lessons of forestry dependence and DANA's sale</td><td>Anchoring on old strengths</td></tr>
-<tr><td>Present-focused</td><td>Current unit economics and orders</td><td>Missing future demand</td></tr>
-<tr><td>Future-focused</td><td>Work back from sustainable premium panels</td><td>Overoptimistic forecasts</td></tr>
-<tr><td>Combined</td><td>Cash floor, product pilots, mission metrics</td><td>The urgent crowds out the important without review dates</td></tr>
-</tbody></table></div>
-<p><b>1. Why has it survived?</b> Stable purpose, adapting economics; the Depression showed concentration risk, expropriation reinforced stewardship; skills built before exposure grew.</p>
-<p><b>2. Why sell a successful DANA?</b> Global growth needed capital and capabilities the owner did not want; real estate gave predictable long-horizon returns. Neuner trained people and learned as a minority partner first.</p>
-<p><b>3. Why keep a loss-making vineyard but demand viability from STIA?</b> Different missions and horizons; the wine restores heritage and jobs with break-even expected over 5 to 10 years; STIA is bigger and exposed. Judge each against stated milestones; no open-ended subsidy.</p>
-<p><b>4. What would Saint Benedict advise; is long-term orientation just risk aversion?</b> Protect people and the means of the mission, bounded experiments, transparent reporting. Risk is allowed when the downside is contained.</p>
-<p><b>5. STIA's options in sequence:</b> low-cost (damages premium identity), status quo (losses continue), premium niche with cost control (builds on scarce capabilities), partnering (lower commitment). Cash controls, then paid pilots, then scale.</p>
-</div></details>
-<details><summary>T. K. Das: psychological time and foresight <span class="pg">pp. 30 to 31</span></summary><div class="in">
-<p><b>Clock time</b> is calendar intervals. <b>Psychological time</b> is how far and how important a future event feels; two executives can agree the date and disagree on urgency, often without noticing.</p>
-<div class="grid">
-<div class="card t-process"><h4>Problem solving: the weathervane</h4><p>Diagnose today's problem, move to a given objective; the fix may be obsolete by delivery. Admont: cut stock, review order contribution. Near-oriented leaders prefer it (a proposition to test).</p></div>
-<div class="card t-good"><h4>Opportunity adoption: the compass</h4><p>Pick a plausible future and work backwards. Admont: assume acoustic panels viable in three years, test pricing and installation now. Distant-oriented leaders prefer it.</p></div>
-</div>
-<p><b>Future-perfect thinking:</b> imagine the opportunity already achieved, list the prerequisites and review dates. <b>Tools:</b> Future SWOT, Future BCG and GE, Future Five Forces; keep a solution stock because preparation can take longer than the window.</p>
-<p><b>Horizons:</b> distant-oriented executives prefer longer planning horizons; hierarchy often decides whose wins. <b>Silent politics of time:</b> people argue about targets inside a schedule whose meaning differs for each of them; make lead time, deadline and opportunity cost explicit.</p>
-<p><b>One-shot change</b> (near-oriented, fixed deadline, concentrated disruption) versus <b>gradual change</b> (distant-oriented, wider scope, less simultaneous resistance). <b>Future competence</b> grasps plausible futures; <b>change competence</b> implements the response.</p>
-<p><b>What makes a five-year plan genuinely long-term?</b> Assumptions that differ from today, named discontinuities, capabilities to build now, and milestones that would change the plan. <b>Cross-reading:</b> Ansoff sets the thrust, Das explains how managers imagine the future and time it, Greve explains why a firm releases a shelved innovation after performance changes.</p>
-</div></details>
-<div class="recall">
-<details><summary>Weathervane or compass: Admont cutting stock levels.</summary><div class="in">Weathervane: problem solving.</div></details>
-<details><summary>Weathervane or compass: working back from viable acoustic panels.</summary><div class="in">Compass: opportunity adoption.</div></details>
-<details><summary>Is Admont past, present or future oriented?</summary><div class="in">All three: past shocks and mission as context, current losses attended to, future niches pursued gradually.</div></details>
-</div>
-<div class="row"><button data-done="s12">Mark done</button><a class="next" href="#s13">Next: router</a></div>
+<h2>Admont and the Das reading on time</h2>
+<p class="sessions">Session 8 <span class="pg">pp. 19, 28 to 32</span></p>
+<div class="shows"><span class="lab">What the case shows</span>
+<p>Admont is a Benedictine monastery in Austria, founded in 1074, that funds its religious and social mission through businesses. In 2015 its timber company, STIA, had lost money for two years under cheap imports and high costs. The case asks how a very long-lived owner should decide: the notes recommend protecting cash now, testing a premium product (acoustic panels) with small pilots, and scaling only if the evidence supports it. Long-term thinking here does not mean avoiding risk; it means taking risks whose downside is contained.</p></div>
+
+<div class="cx t-evidence"><h3>Clock time and psychological time (Das)</h3>
+<p><span class="lab">What it is</span><b>Clock time</b> is the calendar. <b>Psychological time</b> is how far away and how important the future feels to a person. Two executives can agree on a deadline yet feel very different urgency about it, usually without realising it.</p>
+<p><span class="lab">Why it matters</span>People with a <b>near</b> orientation plan over shorter horizons; people with a <b>distant</b> orientation plan further ahead. Whose orientation wins is often decided by hierarchy, which the notes call the silent politics of time.</p></div>
+
+<div class="cx t-process"><h3>Problem solving versus opportunity adoption</h3>
+<p><b>Problem solving</b> (the weathervane): diagnose today's problem and fix it. It reacts to the wind. The risk is that the fix is out of date by the time it is delivered. Near-oriented managers prefer it.</p>
+<p><b>Opportunity adoption</b> (the compass): pick a plausible future and work backwards to what must be done now. Distant-oriented managers prefer it.</p>
+<p><span class="lab">Future-perfect thinking</span>Imagine the future goal already achieved, then list what must have happened to get there and when. Tools such as a future SWOT apply the usual frameworks to a future date.</p></div>
+
+<div class="cx t-good"><h3>One-shot versus gradual change</h3>
+<p><b>One-shot change</b> happens all at once against a fixed deadline; near-oriented leaders favour it, and it concentrates disruption. <b>Gradual change</b> spreads change over time with a wider scope and less resistance at any one moment; distant-oriented leaders favour it.</p>
+<p><span class="lab">In the exam</span>"What makes a five-year plan genuinely long-term?" It is not the length. It must assume a future that differs from today, name possible disruptions, build capabilities now, and set checkpoints that would change the plan.</p></div>
+<div class="row"><button data-done="s12">Mark done</button><a class="next" href="#s13">Next: which idea</a></div>
 </section>
 
+<!-- 13 -->
 <section class="sec rv" id="s13">
 <div class="num">13</div>
-<h2>Which concept fits which situation</h2>
-<p class="sessions">From the notes' cross-case synthesis <span class="pg">p. 27</span> and the quick router in the index</p>
-<div class="scroll"><table class="stack"><thead><tr><th>If the case asks...</th><th>Start with</th><th>Anchor example</th><th>Notes</th></tr></thead><tbody>
-<tr><td>Why did forecasts or explanations fail?</td><td>Overconfidence or attribution</td><td>Theranos, Kingfisher</td><td>pp. 10 to 14</td></tr>
-<tr><td>Why did being below target change the risk taken?</td><td>Reference dependence, prospect theory</td><td>FMCG sales poll, Ranbaxy</td><td>pp. 15 to 16</td></tr>
-<tr><td>What triggered search and how far did it go?</td><td>BTF, problemistic or slack search</td><td>Atos, Asterand, Sony</td><td>pp. 5 to 9, 23 to 24</td></tr>
-<tr><td>Which horizon or sequence explains it?</td><td>Temporal orientation, staging</td><td>Admont, Apple, Biocon</td><td>pp. 18 to 19, 30 to 31</td></tr>
-<tr><td>Who saw what, and why did the firm act?</td><td>Attention-based view</td><td>GreenTech, Atos verticals</td><td>pp. 25 to 26</td></tr>
-<tr><td>Copying or chasing a rival</td><td>Social comparison</td><td>Bajaj and Hero, Jet and IndiGo</td><td>p. 17</td></tr>
-<tr><td>Groups bargaining, compromise strategy</td><td>Coalitions, quasi-resolution</td><td>Atos SPRING, startup exercise</td><td>pp. 5 to 6</td></tr>
-<tr><td>A viral story overriding the data</td><td>Availability, recency, confirmation</td><td>Product manager case</td><td>p. 1</td></tr>
+<h2>Which idea fits which question</h2>
+<p class="sessions"><span class="pg">p. 27</span></p>
+<div class="scroll"><table class="stack"><thead><tr><th>If the question is about...</th><th>Use</th></tr></thead><tbody>
+<tr><td>A forecast that was too rosy, or excuses after a failure</td><td>Overconfidence, attribution bias</td></tr>
+<tr><td>Taking a bigger risk because the firm is below target</td><td>Reference point, loss aversion, prospect theory</td></tr>
+<tr><td>Copying or chasing a rival</td><td>Social comparison, imitation trap</td></tr>
+<tr><td>What made the firm start searching for a fix, and how far it looked</td><td>BTF: problemistic search, slack search</td></tr>
+<tr><td>Departments bargaining to a compromise</td><td>BTF: coalition, quasi-resolution of conflict</td></tr>
+<tr><td>Short-term fixes versus long-term bets, or the order of moves</td><td>Time orientation, Das, staging</td></tr>
+<tr><td>One vivid incident overriding the data</td><td>Availability, recency, confirmation bias</td></tr>
+<tr><td>A meeting where nobody disagreed</td><td>Groupthink</td></tr>
 </tbody></table></div>
 <div class="row"><button data-done="s13">Mark done</button><a class="next" href="#s14">Next: exam kit</a></div>
 </section>
 
+<!-- 14 -->
 <section class="sec rv" id="s14">
 <div class="num">14</div>
-<h2>Exam kit: the answer shape that scored in the midterm</h2>
-<p class="summary">Diagnose like a doctor: name the problem, name the concept, prove it with case facts, explain the mechanism, say what it caused, prescribe a targeted fix. Hedge, offer one alternative explanation, add one outside example, close in one line.</p>
-<div class="chain">
-<div><b>1 Problem</b>What went wrong, in one line.</div>
-<div><b>2 Concept</b>Name it precisely (overplacement, not "bias").</div>
-<div><b>3 Evidence</b>Specific case facts with numbers.</div>
-<div><b>4 Mechanism</b>How it produced the decision.</div>
-<div><b>5 Consequence</b>What it led to.</div>
-<div><b>6 Response</b>A targeted fix and a measure.</div>
+<h2>Exam kit: how to write the answer</h2>
+<p class="summary">Write like a doctor making a diagnosis. Six steps, one or two sentences each.</p>
+<div class="cx t-good">
+<p><b>1. Problem:</b> what went wrong, in one line.</p>
+<p><b>2. Concept:</b> name it precisely, for example "overplacement", not just "bias".</p>
+<p><b>3. Evidence:</b> the specific case facts that show it.</p>
+<p><b>4. Mechanism:</b> how the bias or process produced the decision.</p>
+<p><b>5. Consequence:</b> what it led to.</p>
+<p><b>6. Response:</b> a targeted fix, and how you would measure whether it worked.</p>
 </div>
-<div class="grid">
-<div class="card t-good"><h4>Phrases that earn marks</h4><ul><li>"The evidence is consistent with..."</li><li>"A plausible reading is..., though an alternative explanation is..."</li><li>"If the data show X, this would confirm..."</li></ul></div>
-<div class="card t-risk"><h4>Traps</h4><ul><li>An adverse outcome alone does not prove a bias.</li><li>Bias is not fraud (Theranos).</li><li>Do not mix up self-serving bias and the fundamental attribution error.</li><li>Different poll samples cannot prove individuals changed their minds.</li></ul></div>
-<div class="card t-process"><h4>Tools to drop in</h4><ul><li>Reference-class forecast (outside view)</li><li>Pre-mortem</li><li>Stage gates and pilots</li><li>Independent challenge, red team</li><li>Break-even margin check</li></ul></div>
-</div>
-<details><summary>Past midterm questions: TechNova and Future Works</summary><div class="in">
-<p><b>TechNova retention bonus:</b> a flat bonus failed. Anchoring and narrow framing on pay. Fix: diagnose (exit interviews by segment), segment, intervene (career paths, manager quality, targeted pay), evaluate. Outside example: Adobe's Check-ins.</p>
-<p><b>Future Works AI appraisals:</b> management framed AI as a gain, staff coded it as losses (control, fairness, jobs), and losses loom larger. Calling staff "technophobic" is a fundamental attribution error. Fix: consult, pilot, audit for bias, human oversight, appeals. Outside example: Amazon scrapping its biased AI resume tool.</p>
-</div></details>
+<div class="cx t-risk"><h3>Rules that earn marks</h3>
+<p>A bad outcome alone does not prove a bias; show the process that led there. Offer one alternative explanation, such as an outside shock. Use careful phrasing: "the evidence is consistent with...". Keep bias and fraud separate. Do not confuse self-serving bias with the fundamental attribution error.</p></div>
 <details><summary>Model answer skeleton</summary><div class="in">
-<p><i>"The core problem is [problem]. This is consistent with [concept], because [two case facts]. The mechanism is [how it shaped the choice], which led to [consequence]. An alternative explanation is [external shock], so the claim rests on [evidence of process]. A comparable case is [Theranos, Kingfisher]. To address it, [specific fix], measured by [metric]. In short, [one line]."</i></p>
+<p><i>"The core problem is [problem]. This is consistent with [concept], because [two case facts]. The mechanism is [how it shaped the choice], which led to [consequence]. An alternative explanation is [outside shock], so the claim rests on [evidence about the process]. To address it, [specific fix], measured by [metric]. In short, [one line]."</i></p>
 </div></details>
 <div class="row"><button data-done="s14">Mark done</button><a class="next" href="#quiz">Next: quiz</a></div>
 </section>
 
 <section class="sec rv" id="quiz">
-<h2>Quick-fire, then true or false</h2>
+<h2>Check yourself</h2>
 <p class="sessions">Say the answer, then tap to check.</p>
 <div class="recall">
-<details><summary>"Our margins fell because of the regulator."</summary><div class="in">Self-serving attribution; test whether internal causes were ignored.</div></details>
-<details><summary>Same acquisition pitched as "global foothold" or "struggling business".</summary><div class="in">Framing (Tata and JLR).</div></details>
-<details><summary>Sales and finance agree a capped promotion with a margin floor.</summary><div class="in">Quasi-resolution of conflict (BTF).</div></details>
-<details><summary>Abbey sells a profitable door maker because global growth does not fit its mission.</summary><div class="in">Long-term orientation and owner fit (Admont and DANA, 2005).</div></details>
-<details><summary>True or false: Das says all executives perceive the future the same way.</summary><div class="in"><b>False.</b> Psychological time differs, often unrecognised.</div></details>
-<details><summary>True or false: Admont was founded in 1074.</summary><div class="in"><b>True.</b></div></details>
-<details><summary>True or false: STIA's falling bank debt proves its finances improved.</summary><div class="in"><b>False.</b> Affiliate obligations rose and equity fell.</div></details>
-<details><summary>True or false: losses and gains of the same size feel equally strong.</summary><div class="in"><b>False.</b> Loss aversion.</div></details>
-<details><summary>True or false: the risky snack plan and the sure Rs 15 crore have the same expected profit.</summary><div class="in"><b>True,</b> but not the same risk.</div></details>
-<details><summary>True or false: Theranos's one FDA clearance validated its whole test menu.</summary><div class="in"><b>False.</b> The herpes test clearance said nothing about the rest of the menu.</div></details>
-<details><summary>True or false: the Reductionist school studies coalitions.</summary><div class="in"><b>False.</b> That is the pluralist school; reductionist studies individual cognition.</div></details>
-<details><summary>True or false: Jet copying IndiGo is an example of the imitation trap.</summary><div class="in"><b>True.</b></div></details>
+<details><summary>What is the difference between overestimation and overprecision?</summary><div class="in">Overestimation is thinking the result will be too good. Overprecision is being too sure, with a range that is too narrow.</div></details>
+<details><summary>Why does a firm below its target take more risk?</summary><div class="in">Below the reference point every outcome feels like a loss, and people gamble to avoid locking in a sure loss.</div></details>
+<details><summary>Problemistic search versus slack search?</summary><div class="in">Problemistic is triggered by a shortfall and searches near the problem. Slack search is paid for by spare resources and explores without a crisis.</div></details>
+<details><summary>What is satisficing?</summary><div class="in">Choosing the first option that is good enough, instead of the best possible one.</div></details>
+<details><summary>Weathervane or compass: working backwards from a future goal?</summary><div class="in">Compass: opportunity adoption.</div></details>
+<details><summary>Is a changed default option a nudge?</summary><div class="in">Yes, as long as the other options stay available.</div></details>
 </div>
 </section>
 
 </main>
 
-<section class="end"><div class="wrap">
-<a href="post-midterm.html">On to Sessions 9 to 13</a>
-<p class="score" id="score"></p>
-</div></section>
-
-<script src="app.js"></script>
+<footer><div class="wrap">
+<p><b>What this covers.</b> Sessions 1 to 8, explained from your end-term notes ("BS Final ET Notes", 56 numbered pages). The grey tags are page numbers in those notes. Course content is summarised in my own words.</p>
+<p>Sessions 9 to 13 are on the <a href="https://claude.ai/artifact/LDJsv9w9tr6oqgEvwXHfbR">post-midterm page</a>. Progress marks are saved only in this browser.</p>
+</div></footer>
+<script>
+{
+const sections=[...document.querySelectorAll('.sec[id]')];
+const bar=document.getElementById('prog'),pct=document.getElementById('pct');
+function onScroll(){const h=document.documentElement;const p=Math.min(100,Math.max(0,Math.round(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)));bar.style.width=p+'%';pct.textContent=p+'% read'}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}},{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+let done={};try{done=JSON.parse(localStorage.getItem('bs-recap-pre-done')||'{}')}catch(e){}
+function paint(){document.querySelectorAll('[data-done]').forEach(b=>{const k=b.dataset.done;b.classList.toggle('on',!!done[k]);b.textContent=done[k]?'Done':'Mark done';const a=document.querySelector('.toc a[href="#'+k+'"]');if(a)a.classList.toggle('done',!!done[k])})}
+document.querySelectorAll('[data-done]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.done;done[k]=!done[k];try{localStorage.setItem('bs-recap-pre-done',JSON.stringify(done))}catch(e){}paint()}));
+paint();
+}
+</script>
 </body>
 </html>

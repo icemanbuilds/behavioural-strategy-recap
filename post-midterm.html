@@ -3,30 +3,159 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Behavioural Strategy recap: Sessions 9 to 13</title>
+<title>Behavioural Strategy, post-midterm</title>
+<meta name="claude:search" content="A plain-language revision page for the second half of an MBA course in Behavioural Strategy, built from the student's end-term notes. Each concept is explained as what it is, why it happens and how to use it in an exam answer: aspirations, Shinkle's review, problemistic search, learning from failure, innovation and slack, the attention-based view and ethical drift, with short notes on what each case shows. Calm serif study style.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&display=swap" rel="stylesheet">
 <link href="https://api.fontshare.com/v2/css?f[]=sentient@400,500,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<style>
+:root{color-scheme:light dark;
+--paper:light-dark(#f4efe6,#14120f);--sheet:light-dark(#fffdf8,#1d1a16);--ink:light-dark(#1f1b16,#ece6dc);--soft:light-dark(#5f574c,#b3aa9c);--rule:light-dark(#e2d9c9,#38322a);
+--process:light-dark(#145da8,#7fb2ec);--processw:light-dark(#e3eefa,#16273a);
+--risk:light-dark(#ad3043,#f08a99);--riskw:light-dark(#f9e5e8,#3a1a20);
+--evidence:light-dark(#7044b5,#b99af0);--evidencew:light-dark(#efe8fa,#291f3b);
+--india:light-dark(#8a5707,#e4b25e);--indiaw:light-dark(#f8eedc,#33260f);
+--good:light-dark(#2d6a3e,#8fd3a2);--goodw:light-dark(#e4f2e7,#17301e);
+--head:"Sentient","Hedvig Letters Serif",Georgia,serif;--body:"Hedvig Letters Serif",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 var(--body);overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.12;margin:0 0 .5em;font-weight:600}
+h1{font-size:clamp(34px,6vw,54px);letter-spacing:-.01em}
+h2{font-size:clamp(26px,4vw,36px)}
+h3{font-size:21px;margin-top:1.4em}
+p{margin:0 0 1em}
+a{color:var(--process)}
+strong{font-weight:600}
+code{overflow-wrap:anywhere}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;gap:14px;height:52px}
+.bar b{font-family:var(--head);font-weight:600;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar span{margin-left:auto;color:var(--soft);font-size:14px;white-space:nowrap}
+.prog{position:absolute;left:0;bottom:-1px;height:3px;background:var(--process);width:0;transition:width .15s}
+.toc{border-bottom:1px solid var(--rule);background:var(--sheet)}
+.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:thin}
+.toc a{flex:none;text-decoration:none;color:var(--soft);font-size:14px;padding:6px 11px;border-radius:999px;border:1px solid var(--rule);background:var(--paper)}
+.toc a:hover,.toc a:focus-visible{color:var(--ink);border-color:var(--soft)}
+.toc a.done{color:var(--good);border-color:var(--good)}
+@media(min-width:900px){.toc{position:sticky;top:52px;z-index:19}}
+/* hero */
+.hero{padding:44px 0 28px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center}
+.lede{font-size:19px;color:var(--soft);max-width:34em}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{font-size:13.5px;padding:4px 10px;border-radius:999px;background:var(--sheet);border:1px solid var(--rule);color:var(--soft)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.map{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;padding:10px}
+.map svg{width:100%;height:auto;display:block}
+.map text{font-family:var(--body);fill:var(--ink)}
+.map .small{font-size:12.5px;fill:var(--soft)}
+.flow{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 2.4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.node{opacity:0;animation:pop .6s ease forwards}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pulse{animation:pulse 2.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+/* band */
+.band{background:var(--sheet);border-block:1px solid var(--rule);padding:28px 0}
+.line{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.step{border:1px solid var(--rule);border-radius:12px;padding:10px 12px;background:var(--paper);text-decoration:none;color:var(--ink);transition:transform .2s,border-color .2s}
+.step:hover{transform:translateY(-2px);border-color:var(--soft)}
+.step small{display:block;color:var(--soft);font-size:13px}
+.step b{font-family:var(--head);font-weight:600;font-size:16px;display:block;line-height:1.2;margin:2px 0}
+.step i{font-style:normal;font-size:13.5px;color:var(--soft)}
+/* sections */
+.sec{padding:52px 0 30px;border-bottom:1px solid var(--rule)}
+.num{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--paper);font-family:var(--head);font-size:17px;margin-bottom:12px}
+.sessions{color:var(--soft);font-size:15px;margin:-4px 0 14px}
+.summary{font-size:19px;max-width:42em;border-left:4px solid var(--process);padding:4px 0 4px 16px;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:16px 0}
+.card{background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:16px 18px}
+.card h4{font-size:18px;margin-bottom:6px}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.card ul{margin:0 0 1em;padding-left:1.1em}
+.card li{margin-bottom:4px}
+.t-process{border-top:4px solid var(--process)}.t-risk{border-top:4px solid var(--risk)}.t-evidence{border-top:4px solid var(--evidence)}.t-india{border-top:4px solid var(--india)}.t-good{border-top:4px solid var(--good)}
+.tag{display:inline-block;font-size:12.5px;padding:2px 8px;border-radius:999px;margin:0 4px 6px 0;font-family:var(--body)}
+.tg-p{background:var(--processw);color:var(--process)}.tg-r{background:var(--riskw);color:var(--risk)}.tg-e{background:var(--evidencew);color:var(--evidence)}.tg-i{background:var(--indiaw);color:var(--india)}.tg-g{background:var(--goodw);color:var(--good)}
+.gen{display:inline-block;font-size:12.5px;padding:2px 8px;border-radius:6px;border:1px dashed var(--soft);color:var(--soft);margin-left:6px;vertical-align:2px}
+.case{background:var(--indiaw);border:1px solid color-mix(in srgb,var(--india) 35%,transparent);border-radius:14px;padding:18px 20px;margin:18px 0}
+.case h4{color:var(--india);font-size:19px}
+.trap{background:var(--riskw);border-left:4px solid var(--risk);border-radius:0 12px 12px 0;padding:12px 16px;margin:16px 0}
+.trap b{color:var(--risk)}
+.visual{background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:14px;margin:18px 0}
+.visual svg{width:100%;height:auto;display:block}
+.visual svg text{font-family:var(--body);fill:var(--ink);font-size:14px}
+.visual svg .s{font-size:12.5px;fill:var(--soft)}
+.visual figcaption{color:var(--soft);font-size:14.5px;margin-top:8px}
+details{border:1px solid var(--rule);border-radius:12px;background:var(--sheet);margin:12px 0}
+details>summary{cursor:pointer;padding:13px 16px;font-family:var(--head);font-weight:600;font-size:17px;list-style:none;display:flex;gap:10px;align-items:center}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"+";display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--soft);font-family:var(--body);font-size:16px;transition:transform .25s}
+details[open]>summary::before{transform:rotate(45deg)}
+details .in{padding:0 18px 14px}
+details[open] .in{animation:pop .35s ease}
+.recall{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin-top:14px}
+.recall details{margin:0;background:var(--paper)}
+.recall summary{font-family:var(--body);font-weight:400;font-size:16px}
+.recall .in{color:var(--ink);border-top:1px dashed var(--rule);padding-top:10px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:22px}
+button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--soft);background:transparent;color:var(--ink);cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--process);outline-offset:2px}
+button.on{background:var(--good);border-color:var(--good);color:var(--sheet)}
+.next{font-size:15px;text-decoration:none}
+/* chain */
+.chain{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;margin:14px 0}
+.chain div{flex:1 1 130px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:9px 11px;font-size:14.5px;position:relative}
+.chain div b{display:block;font-family:var(--head);font-weight:600;font-size:13px;color:var(--soft)}
+/* bars */
+.spec{display:grid;gap:6px;margin:12px 0}
+.spec div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px;align-items:center;font-size:14.5px}
+.spec i{display:block;height:14px;border-radius:7px;font-style:normal;transform-origin:left;transform:scaleX(0);transition:transform 1s ease}
+.seen .spec i{transform:scaleX(1)}
+/* table */
+table{border-collapse:collapse;width:100%;font-size:15.5px;background:var(--sheet);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:var(--head);font-weight:600;background:var(--paper)}
+.scroll{overflow-x:auto}
+@media(max-width:640px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:8.4em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.6em;margin-inline-start:-7.9em;color:var(--soft);font-size:13px;white-space:normal}.stack td:empty{display:none}}
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.rv.seen{opacity:1;transform:none}
+footer{padding:40px 0 70px;color:var(--soft);font-size:15px}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.flow{stroke-dashoffset:0}.node{opacity:1}.spec i{transform:none}html{scroll-behavior:auto}}
+.pg{display:inline-block;font-size:12.5px;padding:1px 7px;border-radius:6px;background:var(--paper);border:1px solid var(--rule);color:var(--soft);font-family:var(--body);margin-left:6px;vertical-align:2px;white-space:nowrap}
+.cx{border:1px solid var(--rule);border-radius:14px;background:var(--sheet);padding:16px 20px;margin:16px 0}
+.cx h3{margin:0 0 10px;font-size:21px}
+.cx p{margin:8px 0;max-width:44em}
+.lab{display:block;font-family:var(--head);font-weight:600;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--soft);margin-bottom:2px}
+.cx.t-risk{border-left:4px solid var(--risk)}.cx.t-process{border-left:4px solid var(--process)}.cx.t-evidence{border-left:4px solid var(--evidence)}.cx.t-good{border-left:4px solid var(--good)}.cx.t-india{border-left:4px solid var(--india)}
+.shows{background:var(--indiaw);border:1px solid color-mix(in srgb,var(--india) 35%,transparent);border-radius:14px;padding:14px 18px;margin:16px 0}
+.shows .lab{color:var(--india)}
+.links{background:var(--processw);border-radius:14px;padding:14px 18px;margin:18px 0}
+.links .lab{color:var(--process)}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
-<body data-store="bs-recap-post-done">
-<header class="bar"><div class="wrap"><b>Behavioural Strategy recap</b><nav class="sw" aria-label="Pages"><a href="pre-midterm.html">Sessions 1 to 8</a><a href="post-midterm.html" aria-current="page">Sessions 9 to 13</a></nav><span id="pct">0% read</span></div><div class="prog" id="prog"></div></header>
+<body><header class="bar"><div class="wrap"><b>Behavioural Strategy, post-midterm</b><span id="pct">0% read</span></div><div class="prog" id="prog"></div></header>
 
 <nav class="toc" aria-label="Sections"><div class="wrap">
-<a href="#p1">1 Aspirations</a><a href="#p2">2 Shinkle</a><a href="#p3">3 Ranbaxy</a><a href="#p4">4 Asterand</a><a href="#p5">5 Edmondson</a><a href="#p6">6 Sony, Greve</a><a href="#p7">7 Attention</a><a href="#p8">8 GreenTech</a><a href="#p9">9 The Letter</a><a href="#p10">10 Samsung</a><a href="#p11">11 Router</a><a href="#p12">12 Exam kit</a><a href="#quiz">Quiz</a><a href="pre-midterm.html">Sessions 1 to 8</a>
+<a href="#s1">1 Aspirations</a><a href="#s2">2 Shinkle</a><a href="#s3">3 Ranbaxy</a><a href="#s4">4 Problemistic search</a><a href="#s5">5 Failure</a><a href="#s6">6 Innovation</a><a href="#s7">7 Attention</a><a href="#s8">8 GreenTech</a><a href="#s9">9 The Letter</a><a href="#s10">10 Samsung</a><a href="#s11">11 Which idea</a><a href="#s12">12 Exam kit</a><a href="#quiz">Quiz</a>
 </div></nav>
 
 <section class="hero" id="fits"><div class="wrap">
 <div>
-<h1>Aspirations set the bar. Falling short starts the search. Attention decides what gets seen.</h1>
-<p class="lede">A firm sets an aspiration from its own past, its peers and its survival floor. Below it, the firm searches near the problem and takes more risk. Above it, spare resources fund exploration. Leaders only act on what their structures and channels bring into view, and the outcome resets the next aspiration.</p>
-<p>Sessions 9 to 13, from the end-term notes, with the <span class="pg">p. 56</span> page numbers from those notes on every section. Skim once in about 15 minutes; open the <b>+</b> panels where you are unsure. The <a href="pre-midterm.html">pre-midterm page</a> covers Sessions 1 to 8.</p>
-<div class="meta"><span class="pill">Sessions 9 to 13</span><span class="pill">Notes pp. 20 to 27, 33 to 46, 54 to 56</span><span class="pill">Ranbaxy, Asterand, Sony, GreenTech, Letter, Samsung</span></div>
+<h1>A target sets the bar, falling short starts a search, and attention decides what gets noticed.</h1>
+<p class="lede">The second half follows one chain of reasoning. A firm sets a target, called an aspiration. It compares its results with that target. If it falls short, it searches for a fix and becomes more willing to take risks. If it has spare resources, it can explore new ideas even without a problem. But all of this only happens if leaders actually notice the gap, and what they notice depends on how the firm channels attention. Then the result resets the next target.</p>
+<p>This page covers Sessions 9 to 13. Each idea is explained as what it is, why it happens, and how to use it in an exam answer. The grey tags such as <span class="pg">p. 36</span> are page numbers in your end-term notes. The <a href="https://claude.ai/artifact/Y9p4qbtVZo2uScE2SvXbzM">pre-midterm page</a> covers Sessions 1 to 8.</p>
 </div>
 <figure class="map" aria-label="The aspiration and search loop">
 <svg viewBox="0 0 560 420" role="img">
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--soft)"/></marker></defs>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
 <g style="color:var(--soft)" fill="none" stroke="currentColor" stroke-width="1.8">
 <path class="flow" d="M100 92 C 140 120 180 130 210 138" marker-end="url(#ah)"/>
 <path class="flow" d="M460 92 C 420 120 380 130 350 138" marker-end="url(#ah)"/>
@@ -37,388 +166,269 @@
 <path class="flow" style="animation-delay:1s" d="M440 345 C 420 370 360 385 335 388" marker-end="url(#ah)"/>
 <path class="flow" style="animation-delay:1.3s" d="M220 398 C 40 400 10 250 20 120" marker-end="url(#ah)" stroke-dasharray="4 5"/>
 </g>
-<g class="node" style="animation-delay:.1s"><rect x="20" y="40" width="160" height="54" rx="12" fill="var(--processw)" stroke="var(--process)"/><text x="100" y="64" text-anchor="middle">Historical</text><text x="100" y="83" text-anchor="middle" class="small">our own past</text></g>
-<g class="node" style="animation-delay:.2s"><rect x="380" y="40" width="160" height="54" rx="12" fill="var(--evidencew)" stroke="var(--evidence)"/><text x="460" y="64" text-anchor="middle">Social</text><text x="460" y="83" text-anchor="middle" class="small">what peers achieve</text></g>
-<g class="node" style="animation-delay:.35s"><rect x="200" y="124" width="160" height="54" rx="12" fill="var(--sheet)" stroke="var(--ink)"/><text x="280" y="148" text-anchor="middle" style="font-weight:600">Aspiration</text><text x="280" y="167" text-anchor="middle" class="small">Ranbaxy, Shinkle</text></g>
-<g class="node" style="animation-delay:.5s"><rect x="180" y="206" width="200" height="52" rx="12" fill="var(--sheet)" stroke="var(--soft)"/><text x="280" y="229" text-anchor="middle">Compare with results</text><text x="280" y="247" text-anchor="middle" class="small">only if attention sees it</text></g>
-<g class="node" style="animation-delay:.75s"><rect x="20" y="290" width="200" height="56" rx="12" fill="var(--riskw)" stroke="var(--risk)"/><text x="120" y="314" text-anchor="middle">Below: problemistic</text><text x="120" y="333" text-anchor="middle" class="small">Asterand, Edmondson</text></g>
-<g class="node" style="animation-delay:.85s"><rect x="340" y="290" width="200" height="56" rx="12" fill="var(--goodw)" stroke="var(--good)"/><text x="440" y="314" text-anchor="middle">Slack search</text><text x="440" y="333" text-anchor="middle" class="small">Sony, Greve</text></g>
-<g class="node" style="animation-delay:1.1s"><rect x="220" y="370" width="120" height="40" rx="12" fill="var(--indiaw)" stroke="var(--india)"/><text x="280" y="395" text-anchor="middle">Outcome</text></g>
-<text x="30" y="210" class="small pulse">resets the bar</text>
-<text x="398" y="240" class="small">Attention filters</text><text x="398" y="256" class="small">every arrow (GreenTech)</text>
+<g class="node" style="animation-delay:.1s"><rect x="20" y="40" width="160" height="54" rx="12" fill="var(--processw)" stroke="var(--process)"/><text x="100" y="64" text-anchor="middle">Our own past</text><text x="100" y="83" text-anchor="middle" class="small">historical</text></g>
+<g class="node" style="animation-delay:.2s"><rect x="380" y="40" width="160" height="54" rx="12" fill="var(--evidencew)" stroke="var(--evidence)"/><text x="460" y="64" text-anchor="middle">Our peers</text><text x="460" y="83" text-anchor="middle" class="small">social</text></g>
+<g class="node" style="animation-delay:.35s"><rect x="200" y="124" width="160" height="54" rx="12" fill="var(--sheet)" stroke="var(--ink)"/><text x="280" y="148" text-anchor="middle" style="font-weight:600">Aspiration</text><text x="280" y="167" text-anchor="middle" class="small">the target</text></g>
+<g class="node" style="animation-delay:.5s"><rect x="180" y="206" width="200" height="52" rx="12" fill="var(--sheet)" stroke="var(--soft)"/><text x="280" y="229" text-anchor="middle">Compare with results</text><text x="280" y="247" text-anchor="middle" class="small">only if someone notices</text></g>
+<g class="node" style="animation-delay:.75s"><rect x="20" y="290" width="200" height="56" rx="12" fill="var(--riskw)" stroke="var(--risk)"/><text x="120" y="314" text-anchor="middle">Below: search a fix</text><text x="120" y="333" text-anchor="middle" class="small">problemistic search</text></g>
+<g class="node" style="animation-delay:.85s"><rect x="340" y="290" width="200" height="56" rx="12" fill="var(--goodw)" stroke="var(--good)"/><text x="440" y="314" text-anchor="middle">Spare resources</text><text x="440" y="333" text-anchor="middle" class="small">slack search</text></g>
+<g class="node" style="animation-delay:1.1s"><rect x="220" y="370" width="120" height="40" rx="12" fill="var(--indiaw)" stroke="var(--india)"/><text x="280" y="395" text-anchor="middle">Result</text></g>
+<text x="30" y="210" class="small pulse">resets the target</text>
 </svg>
 </figure>
 </div></section>
 
-<section class="band"><div class="wrap">
-<h2 style="font-size:24px">Post-midterm at a glance</h2>
-<div class="line">
-<a class="step" href="#p1"><small>Session 9</small><b>Aspirations</b><i>BTF, Ansoff, SRP, Shinkle. Case: Ranbaxy</i></a>
-<a class="step" href="#p4"><small>Session 10</small><b>Problemistic search</b><i>Edmondson. Case: Asterand and Amgen</i></a>
-<a class="step" href="#p6"><small>Session 11</small><b>Slack search, innovation</b><i>Greve. Cases: Sony, Samsung</i></a>
-<a class="step" href="#p7"><small>Session 12</small><b>Attention-based view</b><i>Ocasio. Cases: GreenTech, the Letter</i></a>
-<a class="step" href="#p11"><small>Session 13</small><b>Pull it together</b><i>Cross-case router and exam kit</i></a>
-<a class="step" href="pre-midterm.html"><small>Sessions 1 to 8</small><b>Pre-midterm page</b><i>Biases, BTF, prospect theory, time</i></a>
-</div>
-</div></section>
-
 <main class="wrap">
 
-<section class="sec rv" id="p1">
+<!-- 1 -->
+<section class="sec rv" id="s1">
 <div class="num">1</div>
-<h2>Three ways to read a firm's aspiration</h2>
-<p class="sessions">Session 9 <span class="pg">p. 20</span> <span class="pg">p. 36</span></p>
-<p class="summary">Aspirations are the performance levels a firm treats as acceptable or desirable. Feedback against them tells managers whether to continue, search or take risk. Three lenses explain where the target comes from and what it does.</p>
-<div class="grid">
-<div class="card t-process"><span class="tag tg-p">BTF</span><h4>Behavioural theory of the firm</h4><p>Aspiration comes from <b>past performance and peers</b>. A shortfall triggers problemistic search; slack allows experiments. Infosys (founded 1981): the Global Delivery Model and quality processes kept performance improving toward client expectations; FY23 revenue $18.2bn.</p></div>
-<div class="card t-evidence"><span class="tag tg-e">Ansoff</span><h4>Strategic aspiration</h4><p>Aspiration is a <b>deliberate direction</b> that fits environmental turbulence. Five thrusts: stable, reactive, anticipating, exploring, creative. Reliance: textiles to petrochemicals, retail and telecom; Jio had 439.3m subscribers in FY23.</p></div>
-<div class="card t-risk"><span class="tag tg-r">SRP</span><h4>Strategic reference points</h4><p>Several reference points at once (internal, external, survival). <b>Above</b> a point, change feels like a threat to gains; <b>below</b> it, like an opportunity. Mahindra's "Rise" and e-Verito: future customers and competitors as the reference.</p></div>
-</div>
-<div class="scroll"><table class="stack"><thead><tr><th>Lens</th><th>Core logic</th><th>Target comes from</th><th>Typical action</th></tr></thead><tbody>
-<tr><td>BTF</td><td>Satisficing, adaptive</td><td>History and peers</td><td>Search or slack response</td></tr>
-<tr><td>Ansoff</td><td>Turbulence and readiness</td><td>Environment and capabilities</td><td>Choose a strategic thrust</td></tr>
-<tr><td>SRP</td><td>Gap to reference points</td><td>Internal, external, survival</td><td>Defend gains, pursue opportunities</td></tr>
-</tbody></table></div>
-<div class="case"><h4>Worked: the BTF formula <span class="pg">p. 36</span></h4>
-<p>Aspiration = 0.5 x last year's 15% + 0.3 x peer 12% + 0.2 x internal target 20% = <b>15.1%</b>. Attainment discrepancy = actual minus aspiration. A 15% ROA target with 12% actual gives minus 3 points.</p>
-</div>
-<details><summary>Exercises and exam distinction <span class="pg">p. 20</span></summary><div class="in">
-<p><b>Food-delivery startup:</b> BTF sets an order-growth target from last year and rivals; Ansoff picks the thrust (urban dominance or tier-two expansion); SRP defines profit, retention and survival reference points.</p>
-<p><b>Eco-fashion brand:</b> BTF adjusts sustainability targets after results; Ansoff decides how proactive to be in materials; SRP compares with Patagonia-style leaders, customers and survival needs.</p>
-<p>Tata's social-responsibility aspiration (2% social spending, 30-plus companies, 100-plus countries) shows aspirations need not be only financial.</p>
-<p><b>Exam distinction:</b> BTF is reactive (performance versus aspiration), Ansoff proactive (strategic posture), SRP multi-dimensional (several reference points). A strong answer combines them.</p>
-</div></details>
-<div class="recall">
-<details><summary>Below a strategic reference point, change feels like...?</summary><div class="in">An opportunity. Above it, a threat to gains.</div></details>
-<details><summary>Ansoff's five thrusts?</summary><div class="in">Stable, reactive, anticipating, exploring, creative.</div></details>
-</div>
-<div class="row"><button data-done="p1">Mark done</button><a class="next" href="#p2">Next: Shinkle</a></div>
+<h2>Aspirations: three ways to explain a firm's target</h2>
+<p class="sessions">Session 9 <span class="pg">pp. 20, 36</span></p>
+<p class="summary">An <b>aspiration</b> is the level of performance a firm treats as acceptable or desirable. It matters because firms do not react to their results in absolute terms; they react to the gap between results and this target. The course gives three theories of where the target comes from and what it makes the firm do.</p>
+
+<div class="cx t-process"><h3>Behavioural theory of the firm (BTF)</h3>
+<p><span class="lab">What it says</span>The target is set by the firm's own past results and by what similar firms achieve. Falling short triggers a search for a fix and more risk-taking; spare resources allow experiments.</p>
+<p><span class="lab">Its character</span>Reactive: the firm responds to feedback.</p>
+<p><span class="lab">How to calculate it</span>The target is a weighted mix of past results, peer results and any internal goal. For example 0.5 times last year's 15%, plus 0.3 times the peer's 12%, plus 0.2 times an internal goal of 20%, gives a target of 15.1%.</p></div>
+
+<div class="cx t-evidence"><h3>Ansoff's strategic aspiration</h3>
+<p><span class="lab">What it says</span>The target is a deliberate choice of direction that should match how turbulent the environment is. A calm market suits a stable stance; a fast-changing one needs a more forward-looking stance.</p>
+<p><span class="lab">The five stances (called thrusts)</span>Stable, reactive, anticipating, exploring and creative, from least to most forward-looking.</p>
+<p><span class="lab">Its character</span>Proactive: leaders set the direction in advance.</p></div>
+
+<div class="cx t-risk"><h3>Strategic reference point theory (SRP)</h3>
+<p><span class="lab">What it says</span>A firm watches several reference points at once: internal goals, competitors and a survival level. Its position relative to them shapes risk. <b>Above</b> a reference point, change feels like a threat to what it has gained, so it plays safe. <b>Below</b>, change feels like an opportunity, so it takes risks. Near the survival level it becomes very defensive.</p>
+<p><span class="lab">Its character</span>Multi-dimensional: several targets at once.</p></div>
+
+<div class="links"><span class="lab">How to use them together</span><p>BTF explains the reaction to a gap, Ansoff explains the chosen direction, and SRP explains why the same firm may be bold on one dimension and cautious on another. A strong answer uses all three.</p></div>
+<div class="row"><button data-done="s1">Mark done</button><a class="next" href="#s2">Next: Shinkle</a></div>
 </section>
 
-<section class="sec rv" id="p2">
+<!-- 2 -->
+<section class="sec rv" id="s2">
 <div class="num">2</div>
-<h2>Shinkle (2012): what the research actually says</h2>
+<h2>Shinkle (2012): what the research says about aspirations</h2>
 <p class="sessions">Session 9 reading <span class="pg">pp. 36 to 39</span></p>
-<p class="summary">Shinkle reviewed 10 theoretical papers, 62 empirical studies and 4 books on organisational aspirations. Of the empirical work, 50 used BTF, 3 used SRP and none used Ansoff. Three ideas carry the review: the <b>level</b> of the aspiration, the <b>attainment discrepancy</b> (actual minus aspiration) and the <b>strength</b> of commitment to it.</p>
-<div class="chain">
-<div><b>Antecedents</b>Past performance, peers, internal targets, stakeholder expectations.</div>
-<div><b>Aspiration</b>Level, discrepancy, strength.</div>
-<div><b>Consequences</b>Search, risk, innovation, change; also misreporting and corruption under pressure.</div>
-<div><b>Moderators</b>Slack, survival distance, ownership, environment.</div>
-</div>
-<div class="grid">
-<div class="card t-risk"><h4>Why a shortfall may not trigger risk</h4><p>Close to <b>survival</b>, firms protect what is left. Without <b>slack</b> they cannot fund search. With <b>multiple targets</b>, managers attend to them one at a time (sequentially). Learning speed decides how fast the bar moves.</p></div>
-<div class="card t-process"><h4>Stretch goals</h4><p>A 15% stretch target with 12% actual is a gap of minus 3; a 20% target is minus 8. A bigger gap can push risk-taking, or misreporting if the target is impossible.</p></div>
-<div class="card t-evidence"><h4>Measurement</h4><p>Archival data (past ROA, peer ROA) versus direct measures (stated targets). Endogeneity: performance and aspiration shape each other. Bromiley criticises applying prospect theory at firm level.</p></div>
-</div>
-<div class="case"><h4>Worked: the bank exercise <span class="pg">p. 39</span></h4>
-<p>A bank earns 12% ROA, targets 15%, and digital peers earn 20%. Gap to target minus 3, to peers minus 8. Next year ROA rises to 14% and the aspiration adapts to 16%: the gap is still minus 2, so search continues. <b>What Shinkle adds:</b> name which reference point is driving behaviour, and check slack and survival before predicting risk.</p>
-</div>
-<details><summary>Rival explanations and research questions <span class="pg">p. 38</span></summary><div class="in">
-<p>Before claiming an aspiration effect, rule out rivals: a new CEO, regulation, competitor moves, plain capability limits. Ranbaxy link: was the risk from a gap to an aspiration, or from weak quality systems regardless of the target? Good research questions ask which reference point matters, how fast aspirations adapt, and what happens with several conflicting targets.</p>
-</div></details>
-<div class="recall">
-<details><summary>Shinkle's three aspiration constructs?</summary><div class="in">Level, attainment discrepancy, strength.</div></details>
-<details><summary>BTF aspiration from 0.5 x 15%, 0.3 x 12%, 0.2 x 20%?</summary><div class="in">15.1%.</div></details>
-</div>
-<div class="row"><button data-done="p2">Mark done</button><a class="next" href="#p3">Next: Ranbaxy</a></div>
+<p class="summary">Shinkle reviewed the research on organisational aspirations. Most studies used BTF (50 of 62 empirical studies), a few used SRP (3) and none used Ansoff. The review organises the topic into what an aspiration is, what causes it, what it leads to, and what changes its effect.</p>
+
+<div class="cx t-process"><h3>Three ways to describe an aspiration</h3>
+<p><b>Level:</b> how high the target is.</p>
+<p><b>Attainment discrepancy:</b> the gap between actual results and the target (actual minus target). A target of 15% with an actual of 12% gives a gap of minus 3.</p>
+<p><b>Strength:</b> how committed the firm is to the target.</p></div>
+
+<div class="cx t-evidence"><h3>Causes, consequences and moderators</h3>
+<p><b>Causes (antecedents):</b> what sets the target, such as past results, peers, internal goals and stakeholders.</p>
+<p><b>Consequences:</b> what the gap leads to, such as search, risk-taking, innovation and change. Under heavy pressure it can also lead to misreporting and corruption.</p>
+<p><b>Moderators:</b> conditions that change the effect, such as how much slack the firm has, how close it is to survival, who owns it and its environment.</p></div>
+
+<div class="cx t-risk"><h3>Why falling short does not always lead to risk-taking</h3>
+<p><span class="lab">The likely exam question</span>Theory predicts that a firm below target takes more risk. It may not, because: it is close to survival and protects what is left; it has no spare resources to fund a search; it has several targets and deals with them one at a time; or it adjusts its target slowly or quickly.</p>
+<p><span class="lab">In the exam</span>Before predicting risk from a gap, check slack, survival distance and which reference point is driving behaviour. Also rule out other explanations, such as a new CEO or a regulator.</p></div>
+<div class="cx t-good"><h3>Measuring aspirations</h3>
+<p>Researchers either infer targets from records (past and peer results) or ask firms directly for their stated targets. A difficulty is that results and targets influence each other, so it is hard to say which causes which.</p></div>
+<div class="row"><button data-done="s2">Mark done</button><a class="next" href="#s3">Next: Ranbaxy</a></div>
 </section>
 
-<section class="sec rv" id="p3">
+<!-- 3 -->
+<section class="sec rv" id="s3">
 <div class="num">3</div>
-<h2>Ranbaxy: an aspiration that outran its quality systems</h2>
+<h2>Ranbaxy: the aspiration case</h2>
 <p class="sessions">Session 9 case <span class="pg">pp. 21 to 22, 33 to 35, 40 to 41</span></p>
-<p class="summary">From a 1930s drug trading business to India's largest pharma exporter and a $1bn-plus global generics firm, then FDA sanctions, a $500m US settlement in 2013 and absorption by Sun Pharma in 2015. The case question: was the growth aspiration itself the problem, or the speed at which it outran quality, compliance and integration?</p>
-<div class="chain">
-<div><b>1930s to 60s</b>Ranjit and Gurbax Singh trade drugs; Bhai Mohan Singh takes over; a 1959 import ban pushes it into manufacturing (1961).</div>
-<div><b>1970 to early 90s</b>Patents Act 1970 protected processes only: reverse-engineered Calmpose, Roscillin, Cephalexin, Ranitidine. Largest Indian exporter.</div>
-<div><b>1993 to 99</b>Parvinder Singh: $1bn by 2004, anticipates TRIPS, R&amp;D and markets in US, UK, Germany, Brazil, China; Ohm Labs (New Jersey) 1995.</div>
-<div><b>2002 to 08</b>Vision GARUDA: $5bn by 2012, 40% from proprietary products. Malvinder Singh CEO 2006; acquisitions and patent settlements.</div>
-<div><b>2008 to 15</b>Daiichi Sankyo buys control (2008); FDA warning letters, import alert; $500m resolution 2013; Sun Pharma all-stock deal, closed March 2015.</div>
-</div>
-<div class="grid">
-<div class="card t-india"><h4>Growth numbers</h4><ul><li>Sales crossed $1bn in 2003, about $1.72bn by 2007, about $2.25bn by 2012.</li><li>ROCE fell from 40% (1994) to 17.2% (1998) during global build-out.</li><li>2007 mix: emerging markets 46%, US 27%.</li><li>Lipitor generic from Ohm (Dec 2011): over $600m in 180 days.</li></ul></div>
-<div class="card t-risk"><h4>Quality timeline</h4><ul><li>2006 to 07: Paonta Sahib FDA concerns.</li><li>2008 to 09: warning letters, import alert on about 30 products, Application Integrity Policy.</li><li>2012: consent decree; atorvastatin recall (glass).</li><li>2013 to 14: $500m resolution; Mohali and Toansa problems.</li></ul></div>
-<div class="card t-process"><h4>Deals</h4><ul><li>Daiichi 2008: family's 34.8% stake, about $4.8bn deal, weak diligence; goodwill write-off about $3.45bn; arbitral award 2016.</li><li>Sun 2015: $3.2bn all-stock; Daiichi kept 8.9%; $325m-capped indemnity.</li></ul></div>
-</div>
-<div class="scroll"><table class="stack"><thead><tr><th>Lens</th><th>Reading of Ranbaxy</th></tr></thead><tbody>
-<tr><td>BTF</td><td>Ambitious targets plus peer comparison created gaps; problemistic search went into launches and settlements rather than quality systems.</td></tr>
-<tr><td>Ansoff</td><td>An exploring, creative thrust (global, NDDS and NDDR research) ran ahead of the firm's readiness.</td></tr>
-<tr><td>SRP</td><td>Global peers as external reference, GARUDA as internal; the survival floor (regulatory licence) was underweighted.</td></tr>
-</tbody></table></div>
-<div class="trap"><b>Verdict from the notes.</b> The aspiration was not wrong in itself; the speed at which commitments outran readiness was. Compare Theranos: in both, commitment outran evidence of capability.</div>
-<details><summary>Hatch-Waxman, Ceftin, Augmentin and GARUDA's two research paths <span class="pg">pp. 33 to 34</span></summary><div class="in">
-<p><b>US generics rules (1984 Hatch-Waxman):</b> an ANDA lets a generic prove equivalence; a Paragraph IV filing challenges the patent and can win 180 days of exclusivity. Prices fall 25 to 30% early, 70 to 80% later.</p>
-<p><b>Ceftin</b> (cefuroxime axetil): about seven years of litigation, then about $115m extra in 2002. <b>Augmentin:</b> Ranbaxy waited for an appeal; Teva and Geneva entered first, prices dropped 45%, Ranbaxy still made about $66m in year one.</p>
-<p><b>GARUDA research:</b> NDDS (novel drug delivery, 3 to 5 years, once-daily ciprofloxacin licensed to Bayer) versus NDDR (new drug discovery, 10 to 12 years; three NCE filings; a BPH compound licensed to Schwarz; a 2003 GSK alliance).</p>
-<p><b>Leaders:</b> D. S. Brar (local manufacturing, one quality standard, distributors) left 2004; Brian Tempest; Malvinder Singh CEO 2006 with a $2bn-by-2007 goal; Malvinder resigned 2009; Tsutomu Une became chairman and Arun Sawhney CEO (2010).</p>
-</div></details>
-<details><summary>Role-play and the four central questions <span class="pg">pp. 22, 40 to 41</span></summary><div class="in">
-<p><b>Role-play:</b> the CEO defends growth; the R&amp;D head wants research time; the regulatory director wants inspection readiness before launches; the analyst wants margin and ROCE; a competitor exploits FDA trouble. The debrief: speed versus readiness.</p>
-<p><b>Four questions:</b> how did it become global; what did each leader contribute; why did Malvinder sell to Daiichi; was Daiichi or Sun the better owner? A model answer ties each to aspiration, gap and readiness.</p>
-</div></details>
-<div class="recall">
-<details><summary>Was the growth aspiration itself the problem?</summary><div class="in">The gap between aspiration and quality and compliance readiness was the problem, not ambition alone.</div></details>
-<details><summary>What does Paragraph IV give a generic firm?</summary><div class="in">A patent challenge that can win 180 days of exclusivity.</div></details>
-</div>
-<div class="row"><button data-done="p3">Mark done</button><a class="next" href="#p4">Next: Asterand</a></div>
+<div class="shows"><span class="lab">What the case shows</span>
+<p>Ranbaxy grew from an Indian drug trader into a global generics company with a bold target (Vision GARUDA: $5 billion in sales by 2012). Its growth outran its quality systems: US regulators found serious manufacturing and data problems, it paid a $500 million settlement in 2013, and it was taken over by Sun Pharma in 2015. The case question is whether the ambition itself was the problem.</p></div>
+<div class="cx t-evidence"><h3>How to answer</h3>
+<p>The notes' answer: the ambition was not wrong in itself; the problem was the speed at which commitments ran ahead of the firm's readiness in quality and compliance. Use the three lenses. BTF: a large gap between ambitious targets and results pushed search into faster launches rather than better quality systems. Ansoff: a very forward-looking stance was chosen before the firm was ready for it. SRP: leaders watched rivals and their own target, but gave too little weight to the survival reference point, which was their licence to sell in the US.</p>
+<p><span class="lab">Link</span>Compare with Theranos: in both, commitment outran evidence of capability.</p></div>
+<div class="row"><button data-done="s3">Mark done</button><a class="next" href="#s4">Next: problemistic search</a></div>
 </section>
 
-<section class="sec rv" id="p4">
+<!-- 4 -->
+<section class="sec rv" id="s4">
 <div class="num">4</div>
-<h2>Asterand and Amgen: searching too close to the symptom</h2>
-<p class="sessions">Session 10 case <span class="pg">p. 23</span></p>
-<p class="summary">Asterand runs a human tissue bank; Amgen was its first major customer. Shipments kept getting rejected for packaging, labelling and quality. Asterand made minor adjustments each time: problemistic search near the symptom, without durable learning.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Choice</th><th>Benefit</th><th>Risk</th></tr></thead><tbody>
-<tr><td>Continue incremental fixes</td><td>Fast, cheap</td><td>Same failures recur; trust erodes</td></tr>
-<tr><td>Negotiate standards, simplify</td><td>Clear acceptance criteria</td><td>Takes Amgen's time; may seem defensive</td></tr>
-<tr><td>Outsource quality control</td><td>Expertise quickly</td><td>Cost; capability does not build in-house</td></tr>
-<tr><td>Postpone or cancel</td><td>Stops losses</td><td>Loses a flagship customer</td></tr>
-</tbody></table></div>
-<div class="grid">
-<div class="card t-good"><h4>Better response</h4><ol><li>Clarify acceptance criteria with Amgen.</li><li>One owner for the account.</li><li>Log every error.</li><li>Trace root causes.</li><li>Run a pilot batch.</li><li>Measure first-pass acceptance.</li></ol></div>
-<div class="card t-risk"><h4>Class poll</h4><p>The class blamed operations, quality control and communication. All three point to a system problem, not one bad shipment.</p></div>
-<div class="card t-process"><h4>Exam question</h4><p>Why is incremental problem-solving the most local search? It fixes the visible symptom with existing routines and does not question the process that produced it.</p></div>
-</div>
-<div class="row"><button data-done="p4">Mark done</button><a class="next" href="#p5">Next: Edmondson</a></div>
+<h2>Problemistic search, and when it fails</h2>
+<p class="sessions">Session 10 <span class="pg">p. 23</span></p>
+<p class="summary"><b>Problemistic search</b> is the search for a solution that starts when results fall below the target. It begins close to the symptom and to familiar fixes, and only widens if those fail. That makes it cheap and fast, but it can patch the symptom again and again without fixing the cause.</p>
+<div class="cx t-risk"><h3>Local search without learning</h3>
+<p><span class="lab">What it is</span>Each problem gets a small adjustment using existing routines. Nobody asks why the problem keeps happening, so the same failure returns.</p>
+<p><span class="lab">Why it happens</span>Small fixes are quick and do not require admitting a deeper fault.</p>
+<p><span class="lab">The better response</span>Agree clear standards with the customer, give one person ownership, log every error, trace root causes, test changes on a small pilot, and measure how often work is accepted first time.</p></div>
+<div class="shows"><span class="lab">The case: Asterand and Amgen</span>
+<p>Asterand, a human tissue bank, kept having shipments rejected by its first major customer, Amgen, for packaging, labelling and quality faults. It made a minor fix each time. This is problemistic search without durable learning: the search stayed near the symptom.</p></div>
+<div class="row"><button data-done="s4">Mark done</button><a class="next" href="#s5">Next: failure</a></div>
 </section>
 
-<section class="sec rv" id="p5">
+<!-- 5 -->
+<section class="sec rv" id="s5">
 <div class="num">5</div>
-<h2>Edmondson: not every failure deserves blame</h2>
+<h2>Learning from failure (Edmondson, 2011)</h2>
 <p class="sessions">Session 10 reading <span class="pg">pp. 24, 42</span></p>
-<p class="summary">Edmondson (2011): failures range from blameworthy to praiseworthy. Executives estimate only 2 to 5% of failures are truly blameworthy, yet treat most of them that way, so people hide failures and the firm stops learning.</p>
-<figure class="visual"><svg viewBox="0 0 700 130" role="img" aria-label="Spectrum of reasons for failure">
-<defs><linearGradient id="spec" x1="0" x2="1"><stop offset="0" stop-color="var(--risk)"/><stop offset=".5" stop-color="var(--evidence)"/><stop offset="1" stop-color="var(--good)"/></linearGradient></defs>
-<rect x="20" y="40" width="660" height="16" rx="8" fill="url(#spec)"/>
-<text x="20" y="28" class="s">blameworthy</text><text x="680" y="28" text-anchor="end" class="s">praiseworthy</text>
-<text x="20" y="80" class="s">deviance</text><text x="95" y="98" class="s">inattention</text><text x="170" y="80" class="s">lack of ability</text><text x="250" y="98" class="s">process inadequacy</text><text x="360" y="80" class="s">task challenge</text><text x="430" y="98" class="s">process complexity</text><text x="520" y="80" class="s">uncertainty</text><text x="555" y="98" class="s">hypothesis testing</text><text x="560" y="118" class="s">exploratory testing</text>
-</svg><figcaption>Nine reasons for failure. Only the far left is blameworthy.</figcaption></figure>
-<div class="grid">
-<div class="card t-risk"><h4>Preventable</h4><p>Routine work: deviance, inattention, lack of ability. Fix with checklists and training (Toyota's line-stop cord).</p></div>
-<div class="card t-evidence"><h4>Complexity-related</h4><p>Unavoidable in complex systems, like hospital handoffs. Fix with early detection and fast response.</p></div>
-<div class="card t-good"><h4>Intelligent</h4><p>Small, informative experiments at the frontier (IDEO). Encourage them; Eli Lilly held failure parties.</p></div>
-</div>
-<div class="chain">
-<div><b>Detect</b>Make it safe to report: Ford under Mulally's colour-coded reviews, Electricite de France logging anomalies.</div>
-<div><b>Analyse</b>Look beyond the obvious cause: Intermountain Healthcare, the Columbia shuttle lesson.</div>
-<div><b>Experiment</b>Design pilots that can fail informatively: the telco DSL pilot that hid its flaw.</div>
-</div>
-<details><summary>Julie Morath's five practices for psychological safety <span class="pg">p. 42</span></summary><div class="in">
-<ol><li>Frame the work accurately.</li><li>Embrace the messenger.</li><li>Acknowledge limits.</li><li>Invite participation.</li><li>Set boundaries and hold people accountable.</li></ol>
-<p><b>Compare:</b> Asterand treated repeated rejections as one-off failures to patch; Sony and Atos used failure and slack to build a solution stock.</p>
-</div></details>
-<div class="recall">
-<details><summary>Share of failures executives call truly blameworthy?</summary><div class="in">About 2 to 5%.</div></details>
-<details><summary>Three types of failure?</summary><div class="in">Preventable, complexity-related, intelligent.</div></details>
-</div>
-<div class="row"><button data-done="p5">Mark done</button><a class="next" href="#p6">Next: Sony and Greve</a></div>
+<p class="summary">Edmondson argues that most organisations treat failure as something to blame, so people hide it and nothing is learned. In reality only a small share of failures, about 2 to 5% by executives' own estimate, are truly blameworthy. The rest come from complexity or from experiments, and should be studied, not punished.</p>
+<div class="cx t-process"><h3>Three kinds of failure</h3>
+<p><b>Preventable failures</b> happen in routine work, through carelessness, lack of skill or breaking the rules. Fix them with checklists, training and clear processes.</p>
+<p><b>Complexity-related failures</b> happen because complex systems have many interacting parts, so some breakdowns are unavoidable. Fix them by spotting problems early and responding fast.</p>
+<p><b>Intelligent failures</b> happen at the frontier, in small experiments designed to learn something new. They should be encouraged.</p></div>
+<div class="cx t-good"><h3>Psychological safety and the three learning steps</h3>
+<p><span class="lab">What it is</span><b>Psychological safety</b> is a shared belief that you can admit a mistake or raise a concern without being punished. Without it, failures stay hidden.</p>
+<p><span class="lab">The three steps</span><b>Detect</b> failures by making it safe to report them. <b>Analyse</b> them deeply, beyond the obvious cause. <b>Experiment</b> on purpose, with pilots designed to reveal problems.</p>
+<p><span class="lab">Five leadership practices</span>Frame the work accurately, welcome the person who brings bad news, admit your own limits, invite participation, and set clear boundaries while holding people accountable.</p></div>
+<div class="links"><span class="lab">How it connects</span><p>Asterand treated each rejection as a one-off to patch, which is the opposite of what Edmondson recommends. A firm that analyses failures turns problemistic search into real learning.</p></div>
+<div class="row"><button data-done="s5">Mark done</button><a class="next" href="#s6">Next: innovation</a></div>
 </section>
 
-<section class="sec rv" id="p6">
+<!-- 6 -->
+<section class="sec rv" id="s6">
 <div class="num">6</div>
-<h2>Sony and Greve: when firms invent, and when they launch</h2>
+<h2>Slack search and innovation (Greve, 2003)</h2>
 <p class="sessions">Session 11 <span class="pg">pp. 24, 43 to 44</span></p>
-<p class="summary">Sony faced Microsoft in consoles: a performance gap triggered problemistic search, while slack funded PS3, Blu-ray, external developers and online connectivity, building a solution stock. Greve (2003) separates two decisions that most theories merge: developing innovations and launching them.</p>
-<div class="grid">
-<div class="card t-risk"><span class="tag tg-r">H1</span><h4>R&amp;D rises below aspiration</h4><p>Supported. Spending on search rises as performance falls short.</p></div>
-<div class="card t-good"><span class="tag tg-g">H2</span><h4>R&amp;D rises with slack</h4><p>Partly supported: absorbed slack (SG&amp;A over sales) matters.</p></div>
-<div class="card t-process"><span class="tag tg-p">H3a, H3b</span><h4>Launches fall as performance rises</h4><p>Launches fall above aspiration but only weakly below it: an asymmetry. Doing well makes firms keep innovations on the shelf.</p></div>
-</div>
-<figure class="visual"><svg viewBox="0 0 700 210" role="img" aria-label="Greve's two filters">
-<g fill="none" stroke="var(--soft)" stroke-width="1.6"><path class="flow" d="M140 105 H 215" marker-end="url(#ah2)"/><path class="flow" style="animation-delay:.3s" d="M380 105 H 455" marker-end="url(#ah2)"/></g>
-<rect x="20" y="70" width="120" height="70" rx="12" fill="var(--riskw)" stroke="var(--risk)"/><text x="80" y="100" text-anchor="middle">R&amp;D</text><text x="80" y="120" text-anchor="middle" class="s">gap and slack</text>
-<rect x="220" y="60" width="160" height="90" rx="12" fill="var(--processw)" stroke="var(--process)"/><text x="300" y="95" text-anchor="middle">Innovation buffer</text><text x="300" y="115" text-anchor="middle" class="s">ready but not launched</text>
-<rect x="460" y="70" width="140" height="70" rx="12" fill="var(--goodw)" stroke="var(--good)"/><text x="530" y="100" text-anchor="middle">Launch</text><text x="530" y="120" text-anchor="middle" class="s">risk accepted?</text>
-<text x="20" y="180" class="s">Filter 1: is it ready?</text><text x="420" y="180" class="s">Filter 2: will we take the launch risk?</text>
-</svg><figcaption>Performance is a flow, slack is a stock. A firm doing well holds innovations in the buffer instead of launching them.</figcaption></figure>
-<details><summary>Greve's study details <span class="pg">p. 44</span></summary><div class="in">
-<p>11 Japanese shipbuilders, 1971 to 1996 (the 1973 oil shock inside the window). 357 innovations, 401 matches, 246 launches. Measures: R&amp;D intensity; launches; ROA against a weighted aspiration; absorbed slack (SG&amp;A over sales), unabsorbed slack (quick ratio), potential slack (inverse debt to equity). Poisson models for launch counts.</p>
-<p><b>Exam question:</b> why innovate when doing well? Slack funds development, but the launch filter tightens above aspiration, so successful firms stockpile. Alternatives to launching: license, sell, spin off, or hold for the next shortfall.</p>
-</div></details>
-<div class="recall">
-<details><summary>Greve's key asymmetry?</summary><div class="in">Launches fall as performance rises above aspiration, but barely change below it.</div></details>
-<details><summary>Performance versus slack?</summary><div class="in">Performance is a flow (this period); slack is a stock of spare resources.</div></details>
-</div>
-<div class="row"><button data-done="p6">Mark done</button><a class="next" href="#p7">Next: attention</a></div>
+<p class="summary">Greve splits innovation into two separate decisions that most theories merge: <b>developing</b> an innovation (spending on research) and <b>launching</b> it (taking it to market). Performance and slack affect these two decisions differently, which explains why successful firms often sit on finished innovations.</p>
+<div class="cx t-process"><h3>Greve's findings, in plain words</h3>
+<p><b>1. Research spending rises when performance falls below the target.</b> A shortfall triggers search. (Supported.)</p>
+<p><b>2. Research spending rises when the firm has slack.</b> Spare resources pay for exploration. (Partly supported.)</p>
+<p><b>3. Launches fall as performance rises above the target.</b> A firm doing well does not want to risk a launch, so ready innovations wait. Below the target, launches barely change. This uneven effect is the key result.</p>
+<p><span class="lab">The evidence</span>Eleven Japanese shipbuilders, 1971 to 1996.</p></div>
+<div class="cx t-good"><h3>The innovation buffer</h3>
+<p><span class="lab">What it is</span>A stock of innovations that are ready but not yet launched. An innovation passes two filters: first, is it technically ready? Second, is the firm willing to accept the risk of launching it? A successful firm keeps the second filter tight.</p>
+<p><span class="lab">Performance versus slack</span>Performance is a flow: this period's results. Slack is a stock: resources built up over time.</p>
+<p><span class="lab">In the exam</span>"Why would a firm innovate when it is doing well?" Because slack pays for development, but the firm may hold back launches until a shortfall makes the risk feel worth it. It could also license or sell what it does not launch.</p></div>
+<div class="shows"><span class="lab">The case: Sony</span>
+<p>Facing competition from Microsoft in game consoles, Sony searched for answers to the gap (problemistic search) while using its resources to build PlayStation 3, Blu-ray and online features (slack search). Together these built a solution stock.</p></div>
+<div class="row"><button data-done="s6">Mark done</button><a class="next" href="#s7">Next: attention</a></div>
 </section>
 
-<section class="sec rv" id="p7">
+<!-- 7 -->
+<section class="sec rv" id="s7">
 <div class="num">7</div>
-<h2>The attention-based view: firms act on what they notice</h2>
+<h2>The attention-based view (Ocasio, 1997)</h2>
 <p class="sessions">Session 12 <span class="pg">pp. 25 to 27</span></p>
-<p class="summary">Ocasio (1997), building on James (1890), Simon (1947) and Chandler: what a firm does depends on which issues and answers its decision-makers focus on, and that focus is shaped by the situation and by how the firm channels attention.</p>
-<div class="grid">
-<div class="card t-process"><h4>1 Focus of attention</h4><p>Decision-makers act on the issues and answers they attend to. Attention is limited.</p></div>
-<div class="card t-evidence"><h4>2 Situated attention</h4><p>What they attend to depends on the situation they are in (Lewin; Ross and Nisbett, 1991).</p></div>
-<div class="card t-risk"><h4>3 Structural distribution</h4><p>Rules, resources and relationships distribute issues, answers and decision-makers into channels.</p></div>
-</div>
-<figure class="visual"><svg viewBox="0 0 700 150" role="img" aria-label="Attention as a filter">
-<g fill="var(--soft)" opacity=".55"><circle cx="40" cy="40" r="7"/><circle cx="70" cy="70" r="7"/><circle cx="40" cy="100" r="7"/><circle cx="95" cy="35" r="7"/><circle cx="100" cy="110" r="7"/><circle cx="130" cy="75" r="7"/><circle cx="60" cy="130" r="7"/><circle cx="150" cy="30" r="7"/><circle cx="150" cy="120" r="7"/></g>
-<path d="M200 20 L330 60 L330 90 L200 130 Z" fill="var(--processw)" stroke="var(--process)"/>
-<text x="265" y="80" text-anchor="middle" class="s">channels</text>
-<g fill="none" stroke="var(--soft)" stroke-width="1.6"><path class="flow" d="M335 75 H 420" marker-end="url(#ah2)"/></g>
-<circle cx="450" cy="62" r="9" fill="var(--risk)" class="pulse"/><circle cx="450" cy="90" r="9" fill="var(--good)"/>
-<text x="475" y="67">issues that get action</text><text x="475" y="95" class="s">everything else is ignored</text>
-<text x="20" y="148" class="s">environment: many issues and answers</text>
-</svg><figcaption>A shortfall that no channel brings to a decision-maker triggers no search.</figcaption></figure>
-<div class="scroll"><table class="stack"><thead><tr><th>Component</th><th>Meaning</th></tr></thead><tbody>
-<tr><td>Environment</td><td>Stimuli from outside (regulators, rivals, clients)</td></tr>
-<tr><td>Repertoire of issues and answers</td><td>The problems and solutions the firm knows how to talk about</td></tr>
-<tr><td>Procedural and communication channels</td><td>Meetings, reviews, reports where issues are discussed</td></tr>
-<tr><td>Attention structures</td><td>Rules of the game, players, structural positions, resources</td></tr>
-<tr><td>Decision-makers</td><td>Who participates in each channel</td></tr>
-<tr><td>Organisational moves</td><td>The actions that come out</td></tr>
-</tbody></table></div>
-<details><summary>The mechanisms, numbered as in the paper <span class="pg">pp. 26 to 27</span></summary><div class="in">
-<ul><li><b>1a</b> environmental stimuli; <b>1b</b> cultural toolkits; <b>1c</b> embeddedness of issues and answers.</li><li><b>2</b> embodiment of issues and answers in decision-makers.</li><li><b>3</b> availability and salience of issues and answers.</li><li><b>4a</b> valuation of issues and answers; <b>4b</b> channelling of decisions; <b>4c</b> structuring of interests and identities.</li><li><b>5a</b> participation; <b>5b</b> enactment of issues and answers; <b>5c</b> selection of moves.</li><li><b>6</b> effects of moves back on the environment.</li></ul>
-<p><b>Channel versus structure:</b> a channel is the forum (the monthly review); a structure is the rules and positions deciding who sits there and what counts.</p>
-<p><b>Applications:</b> Atos's SPRING created industry channels that made client needs visible. Wells Fargo's cross-selling metric pulled attention to account counts and away from customer harm.</p>
-</div></details>
-<div class="recall">
-<details><summary>Ocasio's three principles?</summary><div class="in">Focus of attention, situated attention, structural distribution of attention.</div></details>
-<details><summary>Issues versus answers?</summary><div class="in">Issues are problems or opportunities to address; answers are the available solutions and routines.</div></details>
-</div>
-<div class="row"><button data-done="p7">Mark done</button><a class="next" href="#p8">Next: GreenTech</a></div>
+<p class="summary">The attention-based view says that what a firm does depends on what its leaders pay attention to. Attention is limited, so most problems and opportunities are never noticed. Which ones get noticed is not random: it depends on the situation people are in and on how the firm's structure routes issues to them.</p>
+<div class="cx t-process"><h3>The three principles</h3>
+<p><b>1. Focus of attention.</b> Decision-makers act on the issues (problems and opportunities) and answers (available solutions) they focus on, and ignore the rest.</p>
+<p><b>2. Situated attention.</b> What a person focuses on depends on their situation: their role, their meetings, the pressures on them. Two managers can read the same data differently because they sit in different places.</p>
+<p><b>3. Structural distribution of attention.</b> The firm's rules, resources and relationships decide which issues reach which people, through which forums. Structure shapes attention.</p></div>
+<div class="cx t-evidence"><h3>The building blocks</h3>
+<p><b>Environment:</b> signals from outside, such as regulators, rivals and clients. <b>Repertoire of issues and answers:</b> the problems and solutions the firm knows how to discuss. <b>Channels:</b> the specific forums, such as a monthly review, where issues are discussed. <b>Attention structures:</b> the rules, positions and incentives that decide who sits in each channel and what counts there. <b>Decision-makers:</b> the people in the channel. <b>Moves:</b> the actions that result, which then change the environment.</p>
+<p><span class="lab">Channel versus structure</span>A channel is the meeting; the structure is the rules deciding who attends and what they are measured on.</p></div>
+<div class="links"><span class="lab">How it connects to everything else</span><p>A shortfall that nobody notices triggers no search. So attention sits underneath BTF: it decides which gaps leaders see. In an answer, ask who saw what, through which channel, and what the firm's metrics pushed them to focus on. To fix it, redesign the channels, who takes part and what is measured.</p></div>
+<div class="row"><button data-done="s7">Mark done</button><a class="next" href="#s8">Next: GreenTech</a></div>
 </section>
 
-<section class="sec rv" id="p8">
+<!-- 8 -->
+<section class="sec rv" id="s8">
 <div class="num">8</div>
-<h2>GreenTech: two camps, two attention structures</h2>
+<h2>GreenTech: applying the attention-based view</h2>
 <p class="sessions">Session 12 exercise <span class="pg">pp. 25, 45 to 46</span></p>
-<p class="summary">A clean-energy firm split between a pro-commercial camp and a pro-residential camp. Each sees different issues because each sits in different channels with different metrics. The ABV question is not who is right, but how the firm's structures decide which view reaches the decision.</p>
-<div class="grid">
-<div class="card t-process"><h4>Diagnose</h4><p>Which channels each camp controls, which metrics each review uses, who participates in the final decision.</p></div>
-<div class="card t-evidence"><h4>Redesign</h4><p>A joint review with both segments' data, an agreed scorecard, a named decision owner.</p></div>
-<div class="card t-good"><h4>Three-month plan</h4><p>Month 1 shared data and criteria; month 2 pilots in both segments; month 3 decide and set review dates.</p></div>
-</div>
-<details><summary>Ranbaxy and Atos through ABV, plus worked questions <span class="pg">pp. 46 to 47</span></summary><div class="in">
-<p><b>Ranbaxy:</b> an FDA notice is the stimulus; launch and quality reviews are the channels; launch authority sat in a structure that rewarded speed, so quality issues lost salience.</p>
-<p><b>Atos:</b> SPRING's six industries changed channels; lighthouse clients raised the salience of cloud, data and security answers.</p>
-<p><b>Worked questions:</b> why did the firm miss a signal everyone could see (channels); why do two units read the same data differently (situated attention); how would you redesign attention (channels, participants, metrics); what can ABV not explain (individual biases, so add them).</p>
-</div></details>
-<div class="row"><button data-done="p8">Mark done</button><a class="next" href="#p9">Next: the Letter</a></div>
+<div class="shows"><span class="lab">What the exercise shows</span>
+<p>A clean-energy firm is split between a camp that wants to focus on commercial customers and a camp that wants residential customers. Each camp sees different evidence because each sits in different meetings with different metrics.</p></div>
+<div class="cx t-good"><h3>How to answer</h3>
+<p>Do not try to decide which camp is right. Diagnose why they see differently: which channels each camp controls, what each review measures, and who takes the final decision. Then redesign: one joint review using data from both segments, an agreed scorecard, and a named decision owner. A simple three-month plan: agree shared data and criteria, run pilots in both segments, then decide and set review dates.</p></div>
+<div class="row"><button data-done="s8">Mark done</button><a class="next" href="#s9">Next: the Letter</a></div>
 </section>
 
-<section class="sec rv" id="p9">
+<!-- 9 -->
+<section class="sec rv" id="s9">
 <div class="num">9</div>
-<h2>A Letter to My Former Professor: how good people drift</h2>
+<h2>A Letter to My Former Professor: how good people drift into wrongdoing</h2>
 <p class="sessions">Session 12 case <span class="pg">pp. 54 to 55</span></p>
-<p class="summary">May 2023. A senior manager at audit and consulting firm Alpha, in the Middle East, writes to a former ethics professor (case by Antonino Vaccaro, IESE). Alpha audits Beta, a telecom group, for over 13,000 billable hours a year, and the team is embedded at Beta. The writer suspects Beta moved losses to affiliated entities (tens of millions of euros) and admits applying about 25% overbilling at the partner's direction. What should the writer do?</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Evidence</th><th>Why it matters</th></tr></thead><tbody>
-<tr><td>Team embedded at Beta: Beta badges, socialising</td><td>Familiarity erodes independence</td></tr>
-<tr><td>Beta hires Alpha staff (about 20% more pay, better car, 40 versus 60 to 70 hours)</td><td>Staff have an incentive to please the client</td></tr>
-<tr><td>Gamma does Beta's internal accounting, led by an ex-Alpha partner</td><td>Conflicted relationships</td></tr>
-<tr><td>Suspected loss transfers plus overbilling at the partner's direction</td><td>Two possible wrongs, both needing escalation</td></tr>
-</tbody></table></div>
-<div class="grid">
-<div class="card t-risk"><h4>Why it happens</h4><ul><li>Familiarity and social identity with the client.</li><li>Self-interest and motivated reasoning.</li><li>Authority and intimidation from the partner.</li><li>Normalisation of deviance.</li><li>Ethical fading and diffusion of responsibility.</li></ul></div>
-<div class="card t-good"><h4>What the writer should do</h4><p>Check the facts immediately; escalate to an independent ethics or risk function outside the engagement chain. Silence, quiet resignation or an informal chat with the partner all fall short.</p></div>
-<div class="card t-evidence"><h4>Virtues the answer cites</h4><p>Integrity, objectivity, competence and due care, confidentiality, professional behaviour, justice, prudence.</p></div>
-</div>
-<div class="trap"><b>Outside anchor.</b> Andersen and Enron: in 2000, $25m audit fees and $27m other fees from one client. A gatekeeper paid by the party it checks is exposed. The same pattern links the Letter to Facebook's role as news gatekeeper.</div>
-<details><summary>Prevention, detection, correction <span class="pg">p. 55</span></summary><div class="in">
-<p><b>Prevent:</b> rotate teams, limit embedding, cap client hiring of audit staff. <b>Detect:</b> independent billing review, protected reporting lines. <b>Correct:</b> investigate, correct invoices, report as required, protect the reporter.</p>
-</div></details>
-<div class="recall">
-<details><summary>Five mechanisms behind the drift?</summary><div class="in">Familiarity and identity; self-interest and motivated reasoning; authority and intimidation; normalisation of deviance; ethical fading and diffused responsibility.</div></details>
-<details><summary>Where should the writer escalate?</summary><div class="in">To an independent ethics or risk function outside the engagement chain.</div></details>
-</div>
-<div class="row"><button data-done="p9">Mark done</button><a class="next" href="#p10">Next: Samsung</a></div>
+<div class="shows"><span class="lab">What the case shows</span>
+<p>A senior manager at an audit firm writes to a former ethics professor. The manager's team works so closely with the client it audits that it has lost its independence, the manager suspects the client is hiding losses, and the manager has overbilled the client at the partner's direction. The question is what to do now.</p></div>
+<div class="cx t-risk"><h3>Why decent people drift</h3>
+<p><b>Familiarity and social identity:</b> working inside the client's offices, people start to feel part of the client and stop questioning it.</p>
+<p><b>Self-interest and motivated reasoning:</b> when the client offers jobs and better pay, people unconsciously reason toward conclusions that suit them.</p>
+<p><b>Authority and intimidation:</b> people follow a senior person's instructions even when they feel wrong.</p>
+<p><b>Normalisation of deviance:</b> small breaches that go unpunished slowly become normal.</p>
+<p><b>Ethical fading and diffusion of responsibility:</b> the moral side of a decision fades from view when it is framed as a business matter, and when many people are involved, each feels less responsible.</p></div>
+<div class="cx t-good"><h3>What the writer should do</h3>
+<p>Check the facts at once, then escalate to an independent ethics or risk function outside the engagement team. Staying silent, quietly resigning or having an informal chat with the partner all fall short, because none of them corrects the problem. Ground the answer in professional virtues: integrity, objectivity, competence and due care, confidentiality, professional behaviour, justice and prudence. For the firm: prevent (rotate teams, limit client hiring of auditors), detect (independent billing review, protected reporting) and correct (investigate, fix invoices, protect the person who reported).</p></div>
+<div class="row"><button data-done="s9">Mark done</button><a class="next" href="#s10">Next: Samsung</a></div>
 </section>
 
-<section class="sec rv" id="p10">
+<!-- 10 -->
+<section class="sec rv" id="s10">
 <div class="num">10</div>
-<h2>Samsung Mobile: winning share, losing profit</h2>
+<h2>Samsung Mobile</h2>
 <p class="sessions">Session 11 case <span class="pg">p. 56</span></p>
-<p class="summary">Q2 2015: Samsung sold 21.4% of smartphones against Apple's 13.9%, yet earned about 14% of industry profit to Apple's 86%. Share had fallen from 32.2% in 2012; mobile operating income fell 38% after the Galaxy S6 and S6 Edge forecasts missed. New mobile head DJ Koh, an R&amp;D engineer, faced three calls: profit or share, Android or its own OS, one global strategy or several.</p>
-<div class="spec">
-<div><span>Samsung unit share</span><i style="background:var(--process);width:21.4%"></i></div>
-<div><span>Apple unit share</span><i style="background:var(--evidence);width:13.9%"></i></div>
-<div><span>Samsung profit share</span><i style="background:var(--process);width:14%"></i></div>
-<div><span>Apple profit share</span><i style="background:var(--evidence);width:86%"></i></div>
-<div><span>iOS retention</span><i style="background:var(--good);width:96%"></i></div>
-<div><span>Android retention</span><i style="background:var(--risk);width:78%"></i></div>
-</div>
-<div class="scroll"><table class="stack"><thead><tr><th>Bias</th><th>How it showed</th><th>Fix</th></tr></thead><tbody>
-<tr><td>Planning fallacy, overconfidence (Kahneman and Lovallo)</td><td>Inside-view forecasts for the S6</td><td>Reference-class forecasts, pre-mortems</td></tr>
-<tr><td>Reference points, loss aversion, aspirations</td><td>Falling share framed as loss: more models, price cuts</td><td>Pick the right reference: profit per user</td></tr>
-<tr><td>Narrow framing, false dichotomy</td><td>"Profit or share", "Android or Tizen"</td><td>Segment: different goals by market</td></tr>
-<tr><td>Competency trap and ABV (Levitt and March; Ocasio)</td><td>Hardware routines and product-focused reviews; IDC called Samsung product-focused, Apple platform-focused</td><td>Platform metrics in leadership reviews</td></tr>
-<tr><td>Status quo bias, switching costs</td><td>iOS keeps 96% of users, Android about 78%; 54% upgrade only when the phone dies</td><td>Build switching costs Samsung owns</td></tr>
-<tr><td>Low-involvement heuristics</td><td>Buyers substitute easy attributes at purchase</td><td>Make differentiation salient in store</td></tr>
-</tbody></table></div>
-<div class="case"><h4>The debiased recommendation</h4>
-<p>Build a profitable, locked-in installed base. Premium phones for margin; mid-range for share in India and emerging markets. Engineer switching costs through Samsung Pay, Knox, TVs and appliances on one account. Make differentiation visible at purchase. Stage Tizen on watches and TVs first. Change KPIs to profit per user and retention before changing products.</p>
-<p><b>Trade-offs:</b> slow payback, strained Google goodwill, ceding the low end.</p>
-</div>
-<div class="recall">
-<details><summary>Why is "Android or Tizen" a trap?</summary><div class="in">Narrow framing: a staged mix (Tizen on watches and TVs) is possible.</div></details>
-<details><summary>Which ABV point fits Samsung?</summary><div class="in">Product-focused review channels kept platform issues out of view.</div></details>
-<details><summary>iOS versus Android retention?</summary><div class="in">About 96% versus 78%.</div></details>
-</div>
-<div class="row"><button data-done="p10">Mark done</button><a class="next" href="#p11">Next: router</a></div>
+<div class="shows"><span class="lab">What the case shows</span>
+<p>In 2015 Samsung sold more smartphones than Apple but earned a small share of the industry's profit, and a flagship phone missed its forecasts. Its new mobile head had to choose between chasing profit or market share, Android or its own operating system, and one global strategy or several. The case is about diagnosing the biases behind those choices.</p></div>
+<div class="cx t-risk"><h3>The biases to name, each in one line</h3>
+<p><b>Planning fallacy and overconfidence:</b> forecasts built from the inside view, ignoring how similar launches turned out. Fix: reference-class forecasts and pre-mortems.</p>
+<p><b>Reference points and loss aversion:</b> falling market share felt like a loss, pushing risky moves such as more models and price cuts.</p>
+<p><b>Narrow framing (a false choice):</b> treating "profit or share" and "Android or own system" as either-or, when a mix was possible.</p>
+<p><b>Competency trap and attention:</b> Samsung's routines and reviews focused on hardware, so platform issues such as keeping customers locked in were not noticed.</p>
+<p><b>Status quo bias and switching costs:</b> customers stay with what they have unless leaving is easy, which favoured Apple's ecosystem.</p></div>
+<div class="cx t-good"><h3>The recommendation</h3>
+<p>Build a profitable base of loyal customers rather than chase share. Use premium phones for margin and mid-range phones for share in emerging markets. Make it costly to leave by linking Samsung's own services and devices to one account. Move to its own system in stages, starting with watches and TVs. Change the measures first, to profit per user and customer retention.</p></div>
+<div class="row"><button data-done="s10">Mark done</button><a class="next" href="#s11">Next: which idea</a></div>
 </section>
 
-<section class="sec rv" id="p11">
+<!-- 11 -->
+<section class="sec rv" id="s11">
 <div class="num">11</div>
-<h2>Which concept fits which situation</h2>
-<p class="sessions">Cross-case synthesis <span class="pg">p. 27</span></p>
-<div class="scroll"><table class="stack"><thead><tr><th>If the case asks...</th><th>Start with</th><th>Anchor cases</th></tr></thead><tbody>
-<tr><td>Why did forecasts or explanations fail?</td><td>Overconfidence, attribution</td><td>Theranos, Kingfisher, Samsung S6</td></tr>
-<tr><td>Why did being below target change risk?</td><td>Reference dependence, prospect theory, aspirations</td><td>FMCG poll, Ranbaxy, Samsung</td></tr>
-<tr><td>What triggered search, and how far did it go?</td><td>BTF, problemistic or slack search, Greve</td><td>Asterand, Sony, Atos</td></tr>
-<tr><td>How should the firm treat failure?</td><td>Edmondson</td><td>Asterand, Toyota, Eli Lilly</td></tr>
-<tr><td>Which horizon or sequence explains it?</td><td>Temporal orientation, staging</td><td>Admont, Apple, Biocon</td></tr>
-<tr><td>Who saw what, and why did the firm act?</td><td>Attention-based view</td><td>GreenTech, Atos, Wells Fargo</td></tr>
-<tr><td>Why did good people go along?</td><td>Normalisation of deviance, ethical fading</td><td>The Letter, Andersen and Enron</td></tr>
+<h2>Which idea fits which question</h2>
+<p class="sessions"><span class="pg">p. 27</span></p>
+<div class="scroll"><table class="stack"><thead><tr><th>If the question is about...</th><th>Use</th></tr></thead><tbody>
+<tr><td>Where a target came from, or how ambitious it was</td><td>BTF, Ansoff, SRP, Shinkle</td></tr>
+<tr><td>Why falling short did or did not lead to risk</td><td>Attainment discrepancy, slack, survival level</td></tr>
+<tr><td>A firm patching the same problem repeatedly</td><td>Problemistic search without learning, Edmondson</td></tr>
+<tr><td>How a firm should treat mistakes</td><td>Edmondson: three kinds of failure, psychological safety</td></tr>
+<tr><td>A successful firm sitting on new ideas</td><td>Greve: development versus launch, innovation buffer</td></tr>
+<tr><td>Why leaders missed something obvious</td><td>Attention-based view: channels and structures</td></tr>
+<tr><td>Why good people went along with wrongdoing</td><td>Normalisation of deviance, ethical fading</td></tr>
+<tr><td>A forecast that missed, or an either-or choice</td><td>Planning fallacy, narrow framing</td></tr>
 </tbody></table></div>
-<div class="row"><button data-done="p11">Mark done</button><a class="next" href="#p12">Next: exam kit</a></div>
+<div class="row"><button data-done="s11">Mark done</button><a class="next" href="#s12">Next: exam kit</a></div>
 </section>
 
-<section class="sec rv" id="p12">
+<!-- 12 -->
+<section class="sec rv" id="s12">
 <div class="num">12</div>
 <h2>Exam kit</h2>
-<p class="summary">Same shape as the midterm: name the problem, name the precise concept, prove it with case facts and numbers, explain the mechanism, state the consequence, prescribe a targeted fix with a measure. Add one rival explanation and one outside example.</p>
-<div class="chain">
-<div><b>1 Problem</b>One line.</div>
-<div><b>2 Concept</b>Attainment discrepancy, not "pressure".</div>
-<div><b>3 Evidence</b>Figures from the case.</div>
-<div><b>4 Mechanism</b>Gap, search, attention.</div>
-<div><b>5 Consequence</b>What it caused.</div>
-<div><b>6 Response</b>Fix and metric.</div>
+<p class="summary">Use the same six steps as the midterm, one or two sentences each.</p>
+<div class="cx t-good">
+<p><b>1. Problem:</b> what went wrong, in one line.</p>
+<p><b>2. Concept:</b> the precise name, for example "attainment discrepancy", not "pressure".</p>
+<p><b>3. Evidence:</b> the case facts that show it.</p>
+<p><b>4. Mechanism:</b> how the gap, the search or the attention structure produced the decision.</p>
+<p><b>5. Consequence:</b> what it led to.</p>
+<p><b>6. Response:</b> a targeted fix and how you would measure it.</p>
 </div>
-<div class="grid">
-<div class="card t-good"><h4>Questions to expect</h4><ul><li>Was Ranbaxy's aspiration the problem?</li><li>Why might a shortfall not induce risk?</li><li>Why do successful firms delay launches?</li><li>Redesign GreenTech's attention structure.</li><li>What should the Letter's writer do?</li><li>Debias Samsung's strategy.</li></ul></div>
-<div class="card t-risk"><h4>Traps</h4><ul><li>A gap alone does not predict risk: check slack and survival.</li><li>Do not call every failure blameworthy.</li><li>ABV is about structures and channels, not just individual focus.</li><li>Do not accept "profit or share" as the only two options.</li></ul></div>
-<div class="card t-process"><h4>Fixes to drop in</h4><ul><li>Reference-class forecast and pre-mortem</li><li>Error logs, root cause, pilot batch</li><li>Joint review channel and shared scorecard</li><li>Independent escalation route</li><li>Profit per user and retention KPIs</li></ul></div>
-</div>
-<div class="row"><button data-done="p12">Mark done</button><a class="next" href="#quiz">Next: quiz</a></div>
+<div class="cx t-risk"><h3>Traps</h3>
+<p>A gap alone does not predict risk; check slack and survival. Not every failure deserves blame. The attention-based view is about structures and channels, not just one person's focus. Do not accept an either-or choice when a staged mix is possible.</p></div>
+<div class="row"><button data-done="s12">Mark done</button><a class="next" href="#quiz">Next: quiz</a></div>
 </section>
 
 <section class="sec rv" id="quiz">
-<h2>Quick-fire, then true or false</h2>
+<h2>Check yourself</h2>
 <p class="sessions">Say the answer, then tap to check.</p>
 <div class="recall">
-<details><summary>A firm hits its target and stops launching ready products.</summary><div class="in">Greve's asymmetry: launches fall above aspiration.</div></details>
-<details><summary>Each rejected shipment gets a quick patch, then the next one fails too.</summary><div class="in">Local problemistic search without learning (Asterand).</div></details>
-<details><summary>Two divisions read the same market data differently.</summary><div class="in">Situated attention (ABV).</div></details>
-<details><summary>Staff stop questioning a client's accounts after months on its premises.</summary><div class="in">Familiarity, social identity, normalisation of deviance (the Letter).</div></details>
-<details><summary>True or false: Shinkle found most empirical aspiration studies used Ansoff.</summary><div class="in"><b>False.</b> 50 used BTF, 3 SRP, none Ansoff.</div></details>
-<details><summary>True or false: Greve studied Japanese shipbuilders.</summary><div class="in"><b>True.</b> 11 firms, 1971 to 1996.</div></details>
-<details><summary>True or false: Samsung sold more phones than Apple but earned less profit in Q2 2015.</summary><div class="in"><b>True.</b> 21.4% units versus 13.9%; about 14% of profit versus 86%.</div></details>
-<details><summary>True or false: Sun Pharma's Ranbaxy deal closed in March 2015.</summary><div class="in"><b>True.</b></div></details>
-<details><summary>True or false: Edmondson says most failures are blameworthy.</summary><div class="in"><b>False.</b> Only about 2 to 5% are.</div></details>
+<details><summary>What is an attainment discrepancy?</summary><div class="in">The gap between actual results and the target: actual minus target.</div></details>
+<details><summary>Below a strategic reference point, does a firm play safe or take risks?</summary><div class="in">It takes risks, because change feels like an opportunity. Above it, it plays safe.</div></details>
+<details><summary>Why do successful firms delay launches?</summary><div class="in">Above the target they are unwilling to risk a launch, so ready innovations wait in the buffer (Greve).</div></details>
+<details><summary>What is psychological safety?</summary><div class="in">The belief that you can admit mistakes or raise concerns without being punished.</div></details>
+<details><summary>Channel versus attention structure?</summary><div class="in">The channel is the forum; the structure is the rules deciding who attends and what counts.</div></details>
+<details><summary>What is normalisation of deviance?</summary><div class="in">Small breaches that go unpunished slowly come to feel normal.</div></details>
 </div>
 </section>
 
 </main>
 
-<section class="end"><div class="wrap">
-<a href="pre-midterm.html">Back to Sessions 1 to 8</a>
-<p class="score" id="score"></p>
-</div></section>
-
-<script src="app.js"></script>
+<footer><div class="wrap">
+<p><b>What this covers.</b> Sessions 9 to 13, explained from your end-term notes ("BS Final ET Notes", 56 numbered pages). The grey tags are page numbers in those notes. Course content is summarised in my own words.</p>
+<p>Sessions 1 to 8 are on the <a href="https://claude.ai/artifact/Y9p4qbtVZo2uScE2SvXbzM">pre-midterm page</a>. Progress marks are saved only in this browser.</p>
+</div></footer>
+<script>
+{
+const sections=[...document.querySelectorAll('.sec[id]')];
+const bar=document.getElementById('prog'),pct=document.getElementById('pct');
+function onScroll(){const h=document.documentElement;const p=Math.min(100,Math.max(0,Math.round(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)));bar.style.width=p+'%';pct.textContent=p+'% read'}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}},{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+let done={};try{done=JSON.parse(localStorage.getItem('bs-recap-post-done')||'{}')}catch(e){}
+function paint(){document.querySelectorAll('[data-done]').forEach(b=>{const k=b.dataset.done;b.classList.toggle('on',!!done[k]);b.textContent=done[k]?'Done':'Mark done';const a=document.querySelector('.toc a[href="#'+k+'"]');if(a)a.classList.toggle('done',!!done[k])})}
+document.querySelectorAll('[data-done]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.done;done[k]=!done[k];try{localStorage.setItem('bs-recap-post-done',JSON.stringify(done))}catch(e){}paint()}));
+paint();
+}
+</script>
 </body>
 </html>
